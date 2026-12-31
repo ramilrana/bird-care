@@ -1,0 +1,293 @@
+[
+ {
+  "group": "Game",
+  "what": "Idea and cage model",
+  "by": "Ramil",
+  "license": "Own work",
+  "files": [
+   "models/cage.glb",
+   "models/cage-far.glb"
+  ]
+ },
+ {
+  "group": "Game",
+  "what": "Birds, garden, aviary, shop and pictures",
+  "by": "Made for this game",
+  "license": "Own work"
+ },
+ {
+  "group": "People and animals",
+  "what": "Girl and boy",
+  "title": "Microsoft Rocketbox",
+  "by": "Microsoft",
+  "url": "https://github.com/microsoft/Microsoft-Rocketbox",
+  "license": "MIT",
+  "licenseUrl": "licenses/rocketbox.txt",
+  "changed": "Simplified. Two people and two of their movements are used.",
+  "files": [
+   "models/girl.glb",
+   "models/boy.glb"
+  ]
+ },
+ {
+  "group": "People and animals",
+  "what": "Fox",
+  "title": "Fox",
+  "by": "pxltiger",
+  "url": "https://skfb.ly/6zM7I",
+  "license": "Creative Commons Attribution 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "changed": "Made smaller. Seven of its movements are used.",
+  "files": [
+   "models/fox.bcp"
+  ]
+ },
+ {
+  "group": "People and animals",
+  "what": "Dog",
+  "title": "Golden Retriever",
+  "by": "Grab3D",
+  "url": "https://grab3d.com/models/animals/golden-retriever/",
+  "license": "CC0 1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "changed": "Simplified, with new paint and paces. Its shape was started with AI by its maker and corrected by hand.",
+  "files": [
+   "models/dog.bcp"
+  ]
+ },
+ {
+  "group": "Sounds",
+  "what": "Lovebird calls",
+  "title": "agapornis chirping",
+  "by": "5ro4",
+  "url": "https://freesound.org/people/5ro4/sounds/701264/",
+  "license": "CC0 1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "changed": "Cut, leveled and shrunk.",
+  "files": [
+   "sounds/lovebird-1.mp3",
+   "sounds/lovebird-2.mp3",
+   "sounds/lovebird-3.mp3",
+   "sounds/lovebird-4.mp3"
+  ]
+ },
+ {
+  "group": "Sounds",
+  "what": "Budgie calls",
+  "title": "budgie chirp",
+  "by": "much_username",
+  "url": "https://freesound.org/people/much_username/sounds/620381/",
+  "license": "CC0 1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "changed": "Cut, leveled and shrunk.",
+  "files": [
+   "sounds/budgie-1.mp3",
+   "sounds/budgie-2.mp3",
+   "sounds/budgie-3.mp3",
+   "sounds/budgie-4.mp3"
+  ]
+ },
+ {
+  "group": "Sounds",
+  "what": "Cockatiel calls",
+  "title": "Cockatiel parakeet 8",
+  "by": "BigSoundBank",
+  "url": "https://bigsoundbank.com/cockatiel-parakeet-8-s2776.html",
+  "license": "CC0 1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "changed": "Cut, leveled and shrunk.",
+  "files": [
+   "sounds/cockatiel-1.mp3",
+   "sounds/cockatiel-2.mp3",
+   "sounds/cockatiel-3.mp3"
+  ]
+ },
+ {
+  "group": "Sounds",
+  "what": "Conure call",
+  "title": "parrot tweet",
+  "by": "samrad20",
+  "url": "https://freesound.org/people/samrad20/sounds/856994/",
+  "license": "CC0 1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "changed": "Cut, leveled and shrunk.",
+  "files": [
+   "sounds/conure.mp3"
+  ]
+ },
+ {
+  "group": "Sounds",
+  "what": "African grey whistle",
+  "title": "Parrots, African gray whistle",
+  "by": "TheKingOfGeeks360",
+  "url": "https://freesound.org/people/TheKingOfGeeks360/sounds/777593/",
+  "license": "CC0 1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "changed": "Cut, leveled and shrunk.",
+  "files": [
+   "sounds/africanGrey.mp3"
+  ]
+ },
+ {
+  "group": "Sounds",
+  "what": "Macaw squawk",
+  "title": "Parrots, blue and gold macaw squawk",
+  "by": "TheKingOfGeeks360",
+  "url": "https://freesound.org/people/TheKingOfGeeks360/sounds/879960/",
+  "license": "CC0 1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "changed": "Cut, leveled and shrunk.",
+  "files": [
+   "sounds/macaw.mp3"
+  ]
+ },
+ {
+  "group": "Sounds",
+  "what": "Chicks",
+  "title": "Baby chick chirp",
+  "by": "Fernanda Tisell",
+  "url": "https://freesound.org/people/JonasTisell/sounds/730526/",
+  "license": "Creative Commons Attribution 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "changed": "Cut, leveled and shrunk.",
+  "files": [
+   "sounds/chicks-1.mp3",
+   "sounds/chicks-2.mp3"
+  ]
+ },
+ {
+  "group": "Sounds",
+  "what": "Fox bark",
+  "title": "foxbark2",
+  "by": "Setzilla",
+  "url": "https://freesound.org/people/Setzilla/sounds/173208/",
+  "license": "CC0 1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "changed": "Cut, leveled and shrunk.",
+  "files": [
+   "sounds/fox.mp3"
+  ]
+ },
+ {
+  "group": "Sounds",
+  "what": "Dog bark",
+  "title": "Barking dog 3",
+  "by": "BigSoundBank",
+  "url": "https://bigsoundbank.com/barking-dog-3-s2955.html",
+  "license": "CC0 1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "changed": "Cut, leveled and shrunk.",
+  "files": [
+   "sounds/dog.mp3"
+  ]
+ },
+ {
+  "group": "Sounds",
+  "what": "Garden",
+  "title": "Outdoor winter ambience, birds, light wind, trees",
+  "by": "lwdickens",
+  "url": "https://freesound.org/people/lwdickens/sounds/260634/",
+  "license": "CC0 1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "changed": "Cut, leveled and shrunk.",
+  "files": [
+   "sounds/garden.mp3"
+  ]
+ },
+ {
+  "group": "Sounds",
+  "what": "Coins",
+  "title": "coins",
+  "by": "olver",
+  "url": "https://freesound.org/people/olver/sounds/129280/",
+  "license": "CC0 1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "changed": "Cut, leveled and shrunk.",
+  "files": [
+   "sounds/coins.mp3"
+  ]
+ },
+ {
+  "group": "Sounds",
+  "what": "Food",
+  "title": "Dropping seeds on metal bowl",
+  "by": "kostas_6",
+  "url": "https://freesound.org/people/kostas_6/sounds/727956/",
+  "license": "CC0 1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "changed": "Cut, leveled and shrunk.",
+  "files": [
+   "sounds/food.mp3"
+  ]
+ },
+ {
+  "group": "Sounds",
+  "what": "Water",
+  "title": "Water pouring into glass bowl 02",
+  "by": "Rudmer_Rotteveel",
+  "url": "https://freesound.org/people/Rudmer_Rotteveel/sounds/700353/",
+  "license": "CC0 1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "changed": "Cut, leveled and shrunk.",
+  "files": [
+   "sounds/water.mp3"
+  ]
+ },
+ {
+  "group": "Sounds",
+  "what": "Chime",
+  "title": "Success sound effect",
+  "by": "Nomagician",
+  "url": "https://freesound.org/people/Nomagician/sounds/833630/",
+  "license": "CC0 1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "changed": "Cut, leveled and shrunk.",
+  "files": [
+   "sounds/chime.mp3"
+  ]
+ },
+ {
+  "group": "Sounds",
+  "what": "Wings",
+  "title": "birdwingflap",
+  "by": "nicStage",
+  "url": "https://freesound.org/people/nicStage/sounds/424463/",
+  "license": "Creative Commons Attribution 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "changed": "Cut, leveled and shrunk.",
+  "files": [
+   "sounds/wings.mp3"
+  ]
+ },
+ {
+  "group": "Sounds",
+  "what": "Cleaning",
+  "title": "Broom",
+  "by": "BigSoundBank",
+  "url": "https://bigsoundbank.com/broom-s0024.html",
+  "license": "CC0 1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "changed": "Cut, leveled and shrunk.",
+  "files": [
+   "sounds/clean.mp3"
+  ]
+ },
+ {
+  "group": "Code",
+  "what": "3D drawing",
+  "title": "three.js",
+  "by": "three.js authors",
+  "url": "https://threejs.org",
+  "license": "MIT",
+  "licenseUrl": "licenses/three.txt"
+ },
+ {
+  "group": "Code",
+  "what": "Android app",
+  "title": "Android Browser Helper",
+  "by": "Google, with AndroidX by the Android Open Source Project, and Kotlin by JetBrains",
+  "url": "https://github.com/GoogleChrome/android-browser-helper",
+  "license": "Apache 2.0",
+  "licenseUrl": "licenses/apache.txt"
+ }
+]

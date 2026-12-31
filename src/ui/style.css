@@ -1,0 +1,318 @@
+:root {
+  --panel: rgba(22, 26, 20, 0.9);
+  --line: rgba(255, 255, 255, 0.16);
+  --text: #f4f1e8;
+  --soft: #c3c6b8;
+  --go: #4f7a2b;
+  --warn: #ffd98a;
+  --bad: #ffb3a3;
+  --edge-l: max(12px, env(safe-area-inset-left));
+  --edge-r: max(12px, env(safe-area-inset-right));
+  --edge-t: max(12px, env(safe-area-inset-top));
+  --edge-b: max(12px, env(safe-area-inset-bottom));
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; overscroll-behavior: none; background: #1a1d18; }
+#view { display: block; width: 100vw; height: 100vh; height: 100dvh; touch-action: none; outline: none; }
+#ui { position: fixed; inset: 0; pointer-events: none; color: var(--text); font: 15px/1.4 system-ui, sans-serif; -webkit-user-select: none; user-select: none; }
+#ui [hidden] { display: none !important; }
+h1, h2, h3, p { margin: 0; }
+h1 { font-size: 22px; }
+h2 { font-size: 20px; }
+h3 { font-size: 15px; }
+.note { color: var(--soft); font-size: 13px; }
+.warning { color: var(--bad); }
+
+.button { pointer-events: auto; min-height: 44px; min-width: 44px; padding: 8px 14px; border: 0; border-radius: 8px; background: #e3ded0; color: #20241c; font: inherit; font-weight: 600; cursor: pointer; touch-action: manipulation; }
+.button:hover { filter: brightness(1.08); }
+.button:active { transform: scale(0.97); }
+.button:focus-visible { outline: 3px solid #9fd1ff; outline-offset: 2px; }
+.button.main { background: var(--go); color: #fff; }
+.button.quiet { background: none; color: var(--text); border: 1px solid var(--line); }
+.button.danger { background: #a5382a; color: #fff; }
+.button.choice { background: #2c3227; color: var(--text); border: 2px solid transparent; }
+.button.choice[aria-pressed='true'] { border-color: #a6d56f; background: #35452a; }
+.choices { display: flex; flex-wrap: wrap; gap: 8px; }
+.sound .button { min-width: 128px; }
+.sound input { flex: 1; min-width: 120px; height: 44px; margin: 0 8px; accent-color: #a6d56f; cursor: pointer; }
+
+.panel { position: absolute; top: var(--edge-t); right: var(--edge-r); width: min(400px, 46vw); max-height: calc(100% - var(--edge-t) - var(--edge-b)); overflow-y: auto; display: flex; flex-direction: column; gap: 10px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); pointer-events: auto; }
+.panel header { position: sticky; z-index: 1; top: -14px; display: flex; justify-content: space-between; align-items: center; margin: -14px -16px 0; padding: 14px 16px 4px; background: #161a14; border-radius: 12px 12px 0 0; }
+.item { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-top: 8px; border-top: 1px solid var(--line); }
+.item > div { display: grid; }
+.item .button { min-width: 96px; }
+
+.choose { top: auto; right: 50%; bottom: var(--edge-b); transform: translateX(50%); width: auto; max-width: calc(100% - 24px); align-items: center; text-align: center; }
+.choose .choices { justify-content: center; }
+.over, .away, .news { top: 50%; right: 50%; transform: translate(50%, -50%); width: min(400px, calc(100% - 24px)); }
+
+.news ul { display: grid; gap: 6px; margin: 0; padding-left: 20px; }
+.birds { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.bird { display: grid; gap: 5px; }
+.need { display: grid; grid-template-columns: 50px 1fr 28px; align-items: center; gap: 8px; font-size: 13px; }
+.need b { text-align: right; font-variant-numeric: tabular-nums; }
+/* One sick bird's button fills the row; more share it two by two. */
+.cures { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.cures .button { padding: 4px 8px; line-height: 1.15; }
+.cures .button:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.ill { color: var(--bad); }
+/* Three or more birds get one short row each, so the whole family fits. */
+.birds.many { grid-template-columns: minmax(0, 1fr); gap: 5px; }
+.many .sex { display: none; }
+.many .bird { grid-template-columns: minmax(0, 1.3fr) repeat(4, minmax(0, 1fr)); align-items: end; gap: 8px; }
+.many h3 { display: flex; min-width: 0; font-size: 13px; line-height: 1.2; white-space: nowrap; }
+.many .called { overflow: hidden; text-overflow: ellipsis; }
+/* The button above says who is sick, so a short row only marks the name. */
+.many .ill { display: none; }
+.many .called:has(~ .ill) { color: var(--bad); }
+.many .need { grid-template-columns: 1fr auto; gap: 1px 4px; font-size: 11px; line-height: 1.2; }
+.many .meter { grid-column: 1 / -1; grid-row: 2; height: 6px; }
+.meter { height: 8px; border-radius: 4px; background: #454b3f; overflow: hidden; }
+.meter i { display: block; height: 100%; border-radius: 4px; background: #8fbf55; }
+.meter[data-level='low'] i { background: #efb13c; }
+.meter[data-level='bad'] i { background: #ee6a52; }
+.actions { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.actions .button { padding: 8px 6px; }
+/* The buttons stay in reach when a full cage makes the window scroll. */
+.panel.cage .actions { position: sticky; bottom: -14px; margin: 0 -16px -14px; padding: 8px 16px 14px; background: #161a14; }
+.button.step { padding: 0; font-size: 24px; line-height: 1; }
+.vacant { display: grid; gap: 8px; }
+.panel .aside { display: none; }
+.two { display: flex; align-items: center; gap: 6px; }
+.two .button { min-width: 72px; padding: 8px 10px; }
+.rows { display: grid; gap: 10px; }
+.rows .note { display: block; }
+.rare { color: #ffd98a; }
+.good { color: #c9eb9c; }
+.sure { display: grid; gap: 8px; padding-top: 8px; border-top: 1px solid var(--line); }
+
+.status { position: absolute; top: var(--edge-t); left: var(--edge-l); display: flex; align-items: center; gap: 16px; padding: 6px 8px 6px 14px; border-radius: 10px; background: var(--panel); font-weight: 600; }
+.status .button { min-height: 44px; font-weight: 500; }
+.me { min-width: 118px; line-height: 1.25; white-space: nowrap; }
+.me > div { display: flex; gap: 12px; }
+.me .player { max-width: 130px; overflow: hidden; text-overflow: ellipsis; color: #c9eb9c; }
+.alerts { position: absolute; top: calc(var(--edge-t) + 64px); left: var(--edge-l); display: grid; gap: 6px; justify-items: start; }
+.button.alert.good { color: #c9eb9c; border-color: rgba(201, 235, 156, 0.4); }
+.button.alert { background: var(--panel); color: var(--warn); border: 1px solid rgba(255, 217, 138, 0.4); font-weight: 500; }
+.thumb { position: absolute; right: var(--edge-r); bottom: var(--edge-b); display: flex; align-items: flex-end; gap: 12px; }
+.button.round, .button.act { min-height: 64px; min-width: 64px; border-radius: 32px; }
+.button.act { min-height: 78px; padding: 0 24px; border-radius: 39px; }
+
+.fox .alert { position: absolute; z-index: 3; top: calc(var(--edge-t) + 62px); left: var(--edge-l); display: flex; align-items: center; gap: 10px; background: #a5382a; color: #fff; border-color: rgba(255, 255, 255, 0.5); font-weight: 700; font-variant-numeric: tabular-nums; }
+/* With a window open the top bar is gone, and lower down it would hide a bird's face. */
+#ui:has(.hud[hidden]) .fox .alert { top: var(--edge-t); }
+/* News that must be read goes under the countdown. */
+#ui:has(.fox:not([hidden])) .notices { top: calc(var(--edge-t) + 52px); }
+/* In the garden it goes beside the top bar: the middle of the view is for aiming. */
+#ui:has(.fox:not([hidden])):has(.hud:not([hidden])) .notices { top: var(--edge-t); left: auto; right: var(--edge-r); transform: none; width: min(340px, calc(100% - 440px)); }
+/* The first-day guide: where the fox's warning goes, which has the right of way. */
+.guide { position: absolute; z-index: 2; top: calc(var(--edge-t) + 62px); left: var(--edge-l); display: flex; align-items: center; gap: 12px; width: max-content; max-width: min(430px, 50vw); padding: 8px 10px 8px 14px; border: 1px solid rgba(201, 235, 156, 0.5); border-radius: 10px; background: rgba(22, 26, 20, 0.94); pointer-events: auto; }
+.guide p { font-weight: 600; }
+.guide .button { flex: none; }
+.guide .arrow { flex: none; }
+#ui:has(.hud[hidden]) .guide { top: var(--edge-t); }
+/* Warnings about the birds stay in sight below the card. */
+#ui:has(.guide:not([hidden])) .alerts { top: calc(var(--edge-t) + 152px); }
+[data-guide='feed'] [data-step='feed'], [data-guide='water'] [data-step='water'], [data-guide='play'] [data-step='play'], [data-guide='clean'] [data-step='clean'], [data-guide='sell'] [data-step='sell'] { outline: 3px solid #a6d56f; outline-offset: 2px; animation: hint 1.4s ease-in-out infinite; }
+/* Clear of the title, which stays at the top while a list is scrolled. */
+[data-step] { scroll-margin: 64px 0 12px; }
+.hinted { outline: 3px solid #a6d56f; outline-offset: 2px; animation: hint 1.4s ease-in-out infinite; }
+@keyframes hint { 50% { outline-offset: 5px; } }
+.arrow { width: 0; height: 0; border: 8px solid transparent; border-top: 0; border-bottom: 18px solid #fff; }
+.aim { position: absolute; left: 50%; top: 50%; width: 34px; height: 34px; margin: -17px; border: 2px solid #fff; border-radius: 50%; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.5), inset 0 0 0 1px rgba(0, 0, 0, 0.5); }
+.aim::after { content: ''; position: absolute; inset: 13px; border-radius: 50%; background: #fff; }
+.button.shoot { position: absolute; right: var(--edge-r); bottom: calc(var(--edge-b) + 88px); min-width: 78px; min-height: 78px; border-radius: 39px; touch-action: none; }
+#ui:has(.fox:not([hidden])) .alerts { top: calc(var(--edge-t) + 120px); }
+
+.stick { position: absolute; left: calc(var(--edge-l) + 76px); top: calc(100% - var(--edge-b) - 84px); width: 104px; height: 104px; margin: -52px; border: 2px solid rgba(255, 255, 255, 0.6); border-radius: 50%; background: rgba(0, 0, 0, 0.2); }
+.stick i { position: absolute; left: 28px; top: 28px; width: 44px; height: 44px; border-radius: 50%; background: rgba(255, 255, 255, 0.75); }
+.stick.idle { opacity: 0.55; }
+
+.toast { position: absolute; z-index: 2; left: 50%; bottom: calc(var(--edge-b) + 8px); transform: translate(-50%, 12px); max-width: min(440px, calc(100% - 24px)); padding: 10px 16px; border-radius: 10px; background: #f4f1e8; color: #20241c; font-weight: 600; opacity: 0; transition: opacity 0.2s, transform 0.2s; }
+.toast.on { opacity: 1; transform: translate(-50%, 0); }
+.toast.bad { background: #ffd9cf; }
+/* Beside a side window, messages move into the part of the screen left free. */
+#ui:has(.panel.cage:not([hidden]), .panel.names:not([hidden]), .panel.nest:not([hidden]), .panel.upgrades:not([hidden]), .panel.dog:not([hidden]), .panel.move:not([hidden]), .panel.incubator:not([hidden]), .panel.shop:not([hidden]), .panel.selling:not([hidden]), .panel.settings:not([hidden])) .toast { left: calc((100% - min(400px, 46vw) - var(--edge-r)) / 2); max-width: calc(100% - min(400px, 46vw) - var(--edge-r) - 24px); }
+/* The feeders and the bath are at the bottom of the cage, so here messages go over the roof. */
+#ui:has(.panel.upgrades:not([hidden]), .panel.today:not([hidden])) .toast { top: var(--edge-t); bottom: auto; }
+/* A row keeps its height when its button goes, so the list does not move under a finger. */
+.upgrades .item { min-height: 53px; }
+.resting { position: absolute; z-index: 2; left: 50%; top: 42%; transform: translateX(-50%); width: max-content; max-width: calc(100% - 24px); padding: 12px 18px; border-radius: 10px; background: var(--panel); text-align: center; }
+.bubble { position: absolute; top: 0; left: 0; z-index: 1; width: max-content; max-width: min(260px, 60vw); padding: 7px 12px; border-radius: 14px; background: #fffdf5; color: #20241c; font-weight: 600; overflow-wrap: anywhere; box-shadow: 0 1px 5px rgba(0, 0, 0, 0.35); }
+/* A petted bird. It rises from the finger. */
+.heart { position: absolute; z-index: 1; margin: -34px 0 0 -14px; width: 28px; color: #ff7d95; font-size: 30px; line-height: 1; text-align: center; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.45); pointer-events: none; animation: heart 0.9s ease-out forwards; }
+@keyframes heart { from { transform: translateY(0) scale(0.6); opacity: 1; } 60% { opacity: 1; } to { transform: translateY(-46px) scale(1.15); opacity: 0; } }
+@keyframes fade { to { opacity: 0; } }
+/* Only for the keyboard: others touch the bird. */
+.button.keys:not(:focus-visible) { position: absolute; width: 1px; height: 1px; min-width: 0; min-height: 0; padding: 0; overflow: hidden; clip-path: inset(50%); }
+.button.keys { min-height: 0; margin-left: 8px; padding: 2px 10px; font-size: 13px; }
+.bubble::after { content: ''; position: absolute; border: 7px solid transparent; }
+.bubble[data-side='over']::after { left: calc(var(--tail) - 7px); top: 100%; border-top-color: #fffdf5; }
+.bubble[data-side='under']::after { left: calc(var(--tail) - 7px); bottom: 100%; border-bottom-color: #fffdf5; }
+.bubble[data-side='right']::after { right: 100%; top: calc(50% - 7px); border-right-color: #fffdf5; }
+.bubble[data-side='left']::after { left: 100%; top: calc(50% - 7px); border-left-color: #fffdf5; }
+.notices { position: absolute; z-index: 3; top: var(--edge-t); left: 50%; transform: translateX(-50%); width: min(520px, calc(100% - 24px)); display: grid; gap: 8px; }
+.notice { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 10px 10px 16px; border-radius: 10px; background: #ffd9cf; color: #20241c; pointer-events: auto; }
+.sideways { position: absolute; z-index: 5; inset: 0; display: grid; place-content: center; justify-items: center; gap: 12px; padding: 24px; text-align: center; background: #1a1d18; pointer-events: auto; }
+.phone { width: 52px; height: 92px; margin-bottom: 12px; border: 4px solid var(--text); border-radius: 12px; animation: turn 2.4s ease-in-out infinite; }
+@keyframes turn { 0%, 25% { transform: rotate(0); } 60%, 100% { transform: rotate(90deg); } }
+.loading { z-index: 4; pointer-events: auto; }
+.paused { position: absolute; z-index: 4; inset: 0; display: grid; place-content: center; justify-items: center; gap: 8px; text-align: center; background: #1a1d18; pointer-events: auto; }
+.name { display: grid; gap: 4px; text-align: left; }
+.name input { width: 100%; min-height: 44px; padding: 8px 12px; border: 2px solid #6d7563; border-radius: 8px; background: #fbf9f2; color: #20241c; font: inherit; font-size: 16px; -webkit-user-select: text; user-select: text; }
+.name input:focus { outline: 3px solid #9fd1ff; border-color: transparent; }
+.name .warning:empty { display: none; }
+.saved { opacity: 0; color: #c9eb9c; font-size: 13px; transition: opacity 0.3s; }
+.saved.on { opacity: 1; }
+.start { top: 50%; right: 50%; transform: translate(50%, -50%); width: min(420px, calc(100% - 24px)); text-align: center; }
+.start .choices { justify-content: center; }
+.panel.book, .panel.quiz { left: var(--edge-l); right: var(--edge-r); width: auto; max-width: 860px; margin: 0 auto; background: rgba(22, 26, 20, 0.96); }
+.panel.gallery { left: var(--edge-l); right: var(--edge-r); width: auto; max-width: 860px; margin: 0 auto; background: rgba(22, 26, 20, 0.96); }
+.panel.credits { left: var(--edge-l); right: var(--edge-r); width: auto; max-width: 860px; margin: 0 auto; background: rgba(22, 26, 20, 0.96); }
+.credit { padding-bottom: 8px; border-bottom: 1px solid var(--line); -webkit-user-select: text; user-select: text; }
+.credit a { display: inline-block; padding: 4px 0; color: #9fd1ff; }
+.album { display: grid; gap: 12px; }
+.panel.today { left: var(--edge-l); right: var(--edge-r); width: auto; max-width: 860px; margin: 0 auto; background: rgba(22, 26, 20, 0.96); }
+.halves { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); align-items: start; gap: 18px; }
+.goals { display: grid; gap: 8px; }
+.goal { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; }
+.goal > div { flex: 1; min-width: 0; }
+.goal .meter { margin: 5px 0 2px; }
+.goal .button { flex: none; padding: 8px 10px; }
+.goal.done { border-color: #a6d56f; }
+.gift .button { width: 100%; }
+.dog.panel .rows { gap: 8px; }
+.rows > .dog { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+.rows > .dog > div { flex: 1; min-width: 0; display: grid; gap: 3px; }
+.dog h3 { display: flex; align-items: center; min-width: 0; white-space: nowrap; }
+.dog .called { overflow: hidden; text-overflow: ellipsis; }
+.dog .sex { font-weight: 400; }
+.dog .need { grid-template-columns: 34px 1fr 26px; }
+.dog .two { flex: none; }
+.dog .two .button { min-width: 0; }
+.bowl { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.bowl .button { flex: none; }
+/* A small cloud: green when all is online, grey while something waits, struck through when it cannot go on. */
+.cloud { width: 22px; height: 15px; align-self: center; background: #a6d56f; --cloud: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 15'%3E%3Cpath d='M6 14a5 5 0 0 1-.6-9.9A6 6 0 0 1 16.6 5 4.6 4.6 0 0 1 17 14Z'/%3E%3C/svg%3E"); -webkit-mask: var(--cloud) center / contain no-repeat; mask: var(--cloud) center / contain no-repeat; }
+.cloud[data-how='waiting'] { background: #d9d5c8; opacity: 0.55; }
+.cloud[data-how='no'] { background: linear-gradient(to top right, var(--warn) 42%, transparent 42% 58%, var(--warn) 58%); }
+.panel.account { left: 50%; right: auto; width: min(560px, calc(100% - 24px)); transform: translateX(-50%); background: rgba(22, 26, 20, 0.97); }
+/* While something is on its way. */
+.account .button[aria-disabled='true'] { opacity: 0.6; cursor: default; }
+.pages { display: grid; gap: 10px; }
+.pages ul { display: grid; gap: 4px; margin: 0; padding-left: 20px; }
+.agree { display: flex; align-items: center; gap: 10px; min-height: 44px; }
+.agree input { flex: none; width: 26px; height: 26px; accent-color: #a6d56f; }
+.code { font: 700 26px/1.3 ui-monospace, Consolas, monospace; letter-spacing: 1px; text-align: center; white-space: nowrap; -webkit-user-select: text; user-select: text; }
+/* The collar it wears in the garden. */
+.collar { flex: none; width: 12px; height: 12px; margin-right: 6px; border: 3px solid; border-radius: 50%; }
+.collar.male { color: #4f8fe0; }
+.collar.female { color: #e2574c; }
+.collar.born { color: #f0c23c; }
+.stickers { display: grid; gap: 8px; }
+.stickers h4 { margin: 0 0 4px; font-size: 13px; font-weight: 500; }
+.places { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+.sticker { display: grid; gap: 2px; font-size: 11px; line-height: 1.15; text-align: center; }
+.places .sticker img { width: 100%; height: auto; border-radius: 8px; }
+/* A shape to wonder about: the colors are taken out. */
+.sticker:not(.found) img { filter: grayscale(1) brightness(0.4) contrast(0.7); }
+.sticker:not(.found) { color: #aab09f; }
+.status .button.waiting { color: var(--warn); border-color: var(--warn); font-weight: 700; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(168px, 1fr)); gap: 12px; }
+.card { overflow: hidden; border: 1px solid var(--line); border-radius: 10px; background: #232820; }
+.card > img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; }
+.who { display: flex; align-items: center; justify-content: space-between; gap: 6px; padding: 6px 8px 8px 10px; }
+.who > div { min-width: 0; }
+.who h3 { overflow: hidden; text-overflow: ellipsis; }
+.button.bulb { flex: none; display: grid; place-items: center; padding: 6px; border-radius: 22px; background: #fff3c4; }
+.trivia { display: grid; grid-template-columns: 220px 1fr; align-items: start; gap: 12px 18px; }
+.trivia > img { grid-row: span 2; width: 100%; height: auto; border-radius: 10px; }
+.trivia [role='status'] { display: grid; gap: 6px; }
+.telling { font-size: 17px; }
+.tabs .button { min-height: 44px; padding: 6px 12px; }
+.page { display: grid; grid-template-columns: 220px 1fr; align-items: start; gap: 18px; }
+.side { display: grid; gap: 10px; }
+.side img { width: 100%; height: auto; border-radius: 10px; }
+.page .fact { display: grid; gap: 2px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+.page .fact p { font-size: 16px; }
+.panel.quiz > .note { min-height: 1.4em; }
+.ask { font-size: 20px; font-weight: 600; }
+.answers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.answers .button { min-height: 56px; }
+.answers .button:disabled { filter: none; opacity: 0.6; cursor: default; }
+.answers .button.right { background: #4f7a2b; color: #fff; opacity: 1; }
+.answers .button.right::before { content: '\2713 '; }
+.answers .button.wrong { background: #7c4036; color: #fff; opacity: 1; }
+.told { display: grid; gap: 4px; min-height: 48px; font-size: 16px; }
+
+@media (max-height: 480px) {
+  #ui { font-size: 14px; line-height: 1.3; }
+  .panel { gap: 7px; padding: 10px 14px; }
+  .panel header { top: -10px; margin: -10px -14px 0; padding: 8px 14px 2px; }
+  .ask { font-size: 18px; }
+  .panel header h2 { font-size: 16px; white-space: nowrap; }
+  /* Between its arrows the title has little room. */
+  /* Six birds have to fit above the buttons. */
+  .panel.cage { gap: 4px; }
+  .panel.cage header { gap: 6px; padding: 4px 14px 0; }
+  .panel.cage header h2 { font-size: 14px; line-height: 1.15; white-space: normal; text-align: center; }
+  .answers .button { min-height: 48px; }
+  .told { min-height: 40px; font-size: 15px; }
+  .bird { gap: 3px; }
+  .panel.cage .actions { bottom: -10px; margin: 0 -14px -10px; padding: 6px 14px 10px; }
+  .status { gap: 8px; }
+  .me .player { max-width: 104px; }
+  .trivia { grid-template-columns: 150px 1fr; gap: 6px 14px; }
+  .trivia [role='status'] { gap: 2px; }
+  .trivia .ask { font-size: 16px; }
+  .telling { font-size: 15px; }
+  .trivia .choices { position: sticky; bottom: -10px; margin-bottom: -10px; padding: 4px 0 10px; background: #161a14; }
+  .status .button { padding: 8px 10px; }
+  /* On a sideways phone the left side belongs to the joystick. */
+  .alerts { top: var(--edge-t); left: auto; right: var(--edge-r); justify-items: end; max-width: calc(100% - 470px); }
+  #ui:has(.fox:not([hidden])) .alerts, #ui:has(.guide:not([hidden])) .alerts { top: var(--edge-t); }
+  /* The card may lie over the joystick, so a thumb goes through it, and only its buttons are felt. */
+  .guide { padding: 4px 6px 4px 12px; pointer-events: none; }
+  #ui:has(.hud:not([hidden])) .guide { max-width: min(560px, 62vw); }
+  #ui:has(.fox:not([hidden])) .alerts .alert:nth-child(n + 2) { display: none; }
+  /* As wide as its rows, so that Start is in sight on the lowest phones. */
+  .choose { flex-direction: row; flex-wrap: wrap; justify-content: center; width: max-content; max-width: min(480px, calc(100% - 24px)); }
+  .choose h1 { flex-basis: 100%; font-size: 18px; }
+}
+/* Four buttons and the name leave room for the warnings on the right. */
+@media (max-height: 480px) and (max-width: 860px) {
+  .status { gap: 5px; padding-left: 10px; }
+  .status .button { padding: 8px 7px; }
+  .me .player { max-width: 66px; }
+  .me > div { gap: 8px; }
+}
+/* The lowest phones: the card is one slim line, so that the cage behind it can be seen. */
+@media (max-height: 250px) {
+  .hint .note { display: none; }
+  #ui:has(.hud:not([hidden])) .hint { top: calc(var(--edge-t) + 56px); max-width: 78vw; padding: 2px 4px 2px 12px; }
+  .hint .button { min-height: 38px; padding: 4px 12px; }
+}
+/* A phone keyboard covers the lower half, so a window with a typing box moves up. */
+@media (max-height: 480px) {
+  .choose:has(input:focus), .start:has(input:focus) { top: var(--edge-t); bottom: auto; transform: translateX(50%); }
+  .choose .name { flex: 1 1 100%; grid-template-columns: auto 1fr; align-items: center; }
+  .page { grid-template-columns: 170px 1fr; }
+  .panel.cage .button { min-height: 40px; padding: 4px 6px; }
+  .panel.cage .actions { grid-template-columns: repeat(4, 1fr); gap: 6px; }
+  .panel.cage .actions .button { font-size: 13px; line-height: 1.1; }
+  .birds.many { gap: 2px; }
+  .many .need, .many h3 { line-height: 1.1; }
+}
+@media (max-width: 560px) {
+  .page, .answers, .trivia, .halves { grid-template-columns: 1fr; }
+}
+@media (max-aspect-ratio: 1/1) {
+  .panel.cage, .panel.names, .panel.nest, .panel.upgrades, .panel.dog, .panel.move, .panel.incubator, .panel.shop, .panel.selling, .panel.settings { top: auto; bottom: var(--edge-b); left: var(--edge-l); right: var(--edge-r); width: auto; max-height: 56%; }
+  #ui:has(.panel.cage:not([hidden]), .panel.names:not([hidden]), .panel.nest:not([hidden]), .panel.upgrades:not([hidden]), .panel.dog:not([hidden]), .panel.move:not([hidden]), .panel.incubator:not([hidden]), .panel.shop:not([hidden]), .panel.selling:not([hidden]), .panel.settings:not([hidden])) .toast { left: 50%; top: auto; bottom: calc(56% + 24px); max-width: calc(100% - 24px); width: max-content; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .toast { transition: none; }
+  .heart { animation-name: fade; }
+  [data-step] { animation: none !important; }
+  .phone { animation: none; transform: rotate(90deg); }
+}

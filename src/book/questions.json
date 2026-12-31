@@ -1,0 +1,1274 @@
+[
+ {
+  "id": "lovebird-1",
+  "topic": "lovebird",
+  "ask": "Where do most kinds of lovebird come from?",
+  "answers": [
+   "Africa",
+   "Australia",
+   "South America"
+  ],
+  "why": "Most kinds come from Africa. One kind comes from the island of Madagascar.",
+  "source": "https://vcahospitals.com/know-your-pet/lovebirds---general"
+ },
+ {
+  "id": "lovebird-2",
+  "topic": "lovebird",
+  "ask": "Which food should a lovebird eat the most of?",
+  "answers": [
+   "Bird pellets",
+   "Sunflower seeds",
+   "Sweet fruit"
+  ],
+  "why": "Pellets are made to give lovebirds what they need. Seeds and fruit should be smaller parts of the diet.",
+  "source": "https://vcahospitals.com/know-your-pet/lovebirds-feeding"
+ },
+ {
+  "id": "lovebird-3",
+  "topic": "lovebird",
+  "ask": "Which of these foods must a lovebird never eat?",
+  "answers": [
+   "Avocado",
+   "Carrot",
+   "Broccoli"
+  ],
+  "why": "Avocado is not safe for birds. Carrot and broccoli are good fresh foods for lovebirds.",
+  "source": "https://www.oregonhumane.org/wp-content/uploads/2022/09/Lovebird-Care-Sheet.pdf"
+ },
+ {
+  "id": "lovebird-4",
+  "topic": "lovebird",
+  "ask": "How does a peach-faced lovebird carry paper strips to its nest?",
+  "answers": [
+   "Tucked into its feathers",
+   "Held in its toes",
+   "Rolled up under its tongue"
+  ],
+  "why": "Peach-faced lovebirds tuck the strips under their wing and tail feathers.",
+  "source": "https://vcahospitals.com/know-your-pet/lovebirds---general"
+ },
+ {
+  "id": "lovebird-5",
+  "topic": "lovebird",
+  "ask": "How many kinds of lovebird are there?",
+  "answers": [
+   "Nine",
+   "Two",
+   "Fifty"
+  ],
+  "why": "There are nine kinds. The peach-faced lovebird is the one most often kept as a pet.",
+  "source": "https://vcahospitals.com/know-your-pet/lovebirds---general"
+ },
+ {
+  "id": "lovebird-6",
+  "topic": "lovebird",
+  "ask": "What color is most of a wild rosy-faced lovebird's body?",
+  "answers": [
+   "Green",
+   "Orange",
+   "Purple"
+  ],
+  "why": "Its body is mostly bright green, and its face is rosy pink.",
+  "source": "https://animaldiversity.org/accounts/Agapornis_roseicollis"
+ },
+ {
+  "id": "lovebird-7",
+  "topic": "lovebird",
+  "ask": "Who is the best cage friend for a lovebird?",
+  "answers": [
+   "Another lovebird",
+   "A large parrot",
+   "A hamster"
+  ],
+  "why": "Lovebirds are very social and are best kept in pairs that get along.",
+  "source": "https://www.mspca.org/pet_resources/bird-care-guide/"
+ },
+ {
+  "id": "lovebird-8",
+  "topic": "lovebird",
+  "ask": "Why should toys leave open space in a lovebird's cage?",
+  "answers": [
+   "It needs room to fly",
+   "Toys make the cage too warm",
+   "Lovebirds do not like toys"
+  ],
+  "why": "Lovebirds like toys, but they get their exercise by flying.",
+  "source": "https://www.oregonhumane.org/wp-content/uploads/2022/09/Lovebird-Care-Sheet.pdf"
+ },
+ {
+  "id": "lovebird-9",
+  "topic": "lovebird",
+  "ask": "When do wild rosy-faced lovebirds go to their roost to sleep?",
+  "answers": [
+   "At night",
+   "In the morning",
+   "At midday"
+  ],
+  "why": "They are busy in the day. At night they often sleep in nests made by other birds.",
+  "source": "https://animaldiversity.org/accounts/Agapornis_roseicollis"
+ },
+ {
+  "id": "budgie-1",
+  "topic": "budgie",
+  "ask": "Where do wild budgies come from?",
+  "answers": [
+   "Australia",
+   "Africa",
+   "South America"
+  ],
+  "why": "Budgies come from Australia, where they live in the drier areas.",
+  "source": "https://vcahospitals.com/know-your-pet/budgies-general"
+ },
+ {
+  "id": "budgie-2",
+  "topic": "budgie",
+  "ask": "What is the full name of the budgie?",
+  "answers": [
+   "Budgerigar",
+   "Canary",
+   "Cockatoo"
+  ],
+  "why": "Budgie is short for budgerigar. Some people also call it a parakeet.",
+  "source": "https://vcahospitals.com/know-your-pet/budgies-general"
+ },
+ {
+  "id": "budgie-3",
+  "topic": "budgie",
+  "ask": "A grown budgie has a bright blue cere. What is it most likely to be?",
+  "answers": [
+   "A male",
+   "A female",
+   "A chick"
+  ],
+  "why": "The cere is the bare part around the nostrils. It is often blue on males and pink or brown on females.",
+  "source": "https://vcahospitals.com/know-your-pet/budgies-general"
+ },
+ {
+  "id": "budgie-4",
+  "topic": "budgie",
+  "ask": "What colors are wild budgies?",
+  "answers": [
+   "Green and yellow",
+   "Blue and white",
+   "Grey and orange"
+  ],
+  "why": "Wild budgies are green with a yellow face. Other colors are seen in pet budgies.",
+  "source": "https://vcahospitals.com/know-your-pet/budgies-general"
+ },
+ {
+  "id": "budgie-5",
+  "topic": "budgie",
+  "ask": "How do wild budgies live?",
+  "answers": [
+   "In large flocks",
+   "Alone",
+   "In pairs, far from other budgies"
+  ],
+  "why": "Living in a flock helps budgies find food and stay safe.",
+  "source": "https://animaldiversity.org/accounts/Melopsittacus_undulatus/"
+ },
+ {
+  "id": "budgie-6",
+  "topic": "budgie",
+  "ask": "Why are only seeds a poor diet for a budgie?",
+  "answers": [
+   "They have too much fat",
+   "They have too much water",
+   "Budgies cannot open them"
+  ],
+  "why": "Seeds are high in fat and often lack the vitamins a budgie needs.",
+  "source": "https://vcahospitals.com/know-your-pet/budgies-feeding"
+ },
+ {
+  "id": "budgie-7",
+  "topic": "budgie",
+  "ask": "What should you do with fresh food a budgie has not eaten after two hours?",
+  "answers": [
+   "Take it out",
+   "Leave it for the next day",
+   "Put it in the water dish"
+  ],
+  "why": "Fresh food can spoil, so take it away after about two hours.",
+  "source": "https://vcahospitals.com/know-your-pet/budgies-feeding"
+ },
+ {
+  "id": "budgie-8",
+  "topic": "budgie",
+  "ask": "Which cage is big enough for a budgie?",
+  "answers": [
+   "One it can fly around in",
+   "One it can only turn around in",
+   "One just as wide as its wings"
+  ],
+  "why": "A budgie should be able to fly between perches and stretch its wings fully.",
+  "source": "https://spca.nz/advice-and-welfare/article/caring-for-budgies"
+ },
+ {
+  "id": "budgie-9",
+  "topic": "budgie",
+  "ask": "Why should you not put a perch above a budgie's water?",
+  "answers": [
+   "Droppings could fall in",
+   "The water would get too cold",
+   "The water would dry up faster"
+  ],
+  "why": "Keeping perches away from food and water helps them stay clean.",
+  "source": "https://spca.nz/advice-and-welfare/article/caring-for-budgies"
+ },
+ {
+  "id": "cockatiel-1",
+  "topic": "cockatiel",
+  "ask": "What are the tall feathers on a cockatiel's head called?",
+  "answers": [
+   "A crest",
+   "A mane",
+   "A bib"
+  ],
+  "why": "A cockatiel can lift or lower its crest to show how it feels.",
+  "source": "https://animaldiversity.org/accounts/Nymphicus_hollandicus/"
+ },
+ {
+  "id": "cockatiel-2",
+  "topic": "cockatiel",
+  "ask": "Where do wild cockatiels find most of their food?",
+  "answers": [
+   "On the ground",
+   "High in the treetops",
+   "In rivers"
+  ],
+  "why": "They walk on the ground in open places and look for seeds.",
+  "source": "https://animaldiversity.org/accounts/Nymphicus_hollandicus/"
+ },
+ {
+  "id": "cockatiel-3",
+  "topic": "cockatiel",
+  "ask": "What color are a wild cockatiel's cheek patches?",
+  "answers": [
+   "Orange",
+   "Blue",
+   "Green"
+  ],
+  "why": "Cockatiels have orange cheek patches. They are usually brighter on males.",
+  "source": "https://vcahospitals.com/know-your-pet/cockatiels-general"
+ },
+ {
+  "id": "cockatiel-4",
+  "topic": "cockatiel",
+  "ask": "How big is a cockatiel next to a budgie?",
+  "answers": [
+   "Bigger",
+   "Smaller",
+   "The same size"
+  ],
+  "why": "A cockatiel is bigger than a budgie but smaller than the large parrots.",
+  "source": "https://vcahospitals.com/know-your-pet/cockatiels-general"
+ },
+ {
+  "id": "cockatiel-5",
+  "topic": "cockatiel",
+  "ask": "What does a wild cockatiel do when it is in danger?",
+  "answers": [
+   "It flies away",
+   "It stays and fights",
+   "It digs a hole"
+  ],
+  "why": "Cockatiels are shy and fast. They can fly at more than 40 miles (64 km) per hour.",
+  "source": "https://animaldiversity.org/accounts/Nymphicus_hollandicus/"
+ },
+ {
+  "id": "cockatiel-6",
+  "topic": "cockatiel",
+  "ask": "Which of these must a cockatiel never eat?",
+  "answers": [
+   "Chocolate",
+   "Washed vegetables",
+   "A little fruit"
+  ],
+  "why": "Chocolate must never be given to birds. Washed vegetables and a little fruit are fine.",
+  "source": "https://vcahospitals.com/know-your-pet/cockatiels-feeding"
+ },
+ {
+  "id": "cockatiel-7",
+  "topic": "cockatiel",
+  "ask": "What should you take out before giving a cockatiel some apple?",
+  "answers": [
+   "The seeds",
+   "The skin",
+   "The juice"
+  ],
+  "why": "Apple seeds may be poisonous to birds. The skin can stay on if it is washed.",
+  "source": "https://vcahospitals.com/know-your-pet/cockatiels-feeding"
+ },
+ {
+  "id": "cockatiel-8",
+  "topic": "cockatiel",
+  "ask": "Where do wild cockatiels make their nests?",
+  "answers": [
+   "In holes in trees",
+   "On sandy beaches",
+   "In long grass"
+  ],
+  "why": "They like large holes in trees, often close to water.",
+  "source": "https://animaldiversity.org/accounts/Nymphicus_hollandicus/"
+ },
+ {
+  "id": "cockatiel-9",
+  "topic": "cockatiel",
+  "ask": "Cockatiels like to chew. Which of these is safe for them?",
+  "answers": [
+   "Plain cardboard",
+   "An electric cord",
+   "Painted wood"
+  ],
+  "why": "Plain cardboard, paper and untreated wood are good things for a cockatiel to chew.",
+  "source": "https://vcahospitals.com/know-your-pet/cockatiels-general"
+ },
+ {
+  "id": "general-1",
+  "topic": "general",
+  "ask": "Which kitchen item can make air that is dangerous for birds?",
+  "answers": [
+   "A very hot non-stick pan",
+   "A wooden spoon",
+   "A cold glass bowl"
+  ],
+  "why": "Very hot non-stick pans give off fumes that harm birds. Keep birds out of the kitchen.",
+  "source": "https://kb.rspca.org.au/knowledge-base/how-will-i-keep-my-bird-safe-against-household-hazards/"
+ },
+ {
+  "id": "general-2",
+  "topic": "general",
+  "ask": "Which is a good place for a bird cage?",
+  "answers": [
+   "Beside a solid wall",
+   "Next to a heater",
+   "Near the stove"
+  ],
+  "why": "A wall helps a bird feel safe. Heaters, stoves and cold drafts are bad for it.",
+  "source": "https://www.rspca.org.uk/adviceandwelfare/pets/birds/environment"
+ },
+ {
+  "id": "general-3",
+  "topic": "general",
+  "ask": "What should you do after you touch a bird or its cage?",
+  "answers": [
+   "Wash your hands with soap",
+   "Wipe your hands on a towel",
+   "Rinse your hands in its water dish"
+  ],
+  "why": "Birds can carry germs, so wash your hands with soap and water every time.",
+  "source": "https://www.cdc.gov/healthy-pets/about/birds.html"
+ },
+ {
+  "id": "general-4",
+  "topic": "general",
+  "ask": "Your bird is fluffed up and not eating. What should you do?",
+  "answers": [
+   "Ask an adult to call a bird vet",
+   "Wait a week to see if it gets better",
+   "Give it a new toy to play with"
+  ],
+  "why": "These can be signs of illness. A bird vet should be called quickly.",
+  "source": "https://vcahospitals.com/know-your-pet/recognizing-the-signs-of-illness-in-pet-birds"
+ },
+ {
+  "id": "general-5",
+  "topic": "general",
+  "ask": "Why can it be hard to tell that a bird is ill?",
+  "answers": [
+   "Birds hide it",
+   "Birds are never ill",
+   "Birds are only ill at night"
+  ],
+  "why": "Birds naturally hide weakness, so watch for small changes each day.",
+  "source": "https://vcahospitals.com/know-your-pet/recognizing-the-signs-of-illness-in-pet-birds"
+ },
+ {
+  "id": "general-6",
+  "topic": "general",
+  "ask": "What should be off before a bird flies around a room?",
+  "answers": [
+   "The ceiling fan",
+   "The radio",
+   "The lights"
+  ],
+  "why": "A flying bird can be hurt by a moving fan. Close the windows and doors too.",
+  "source": "https://www.rspca.org.uk/adviceandwelfare/pets/birds/environment"
+ },
+ {
+  "id": "general-7",
+  "topic": "general",
+  "ask": "What is it called when a bird loses old feathers and grows new ones?",
+  "answers": [
+   "Molting",
+   "Preening",
+   "Roosting"
+  ],
+  "why": "Most birds molt at least once a year. It happens slowly.",
+  "source": "https://www.merckvetmanual.com/bird-owners/disorders-and-diseases-of-birds/skin-and-feather-disorders-of-pet-birds"
+ },
+ {
+  "id": "general-8",
+  "topic": "general",
+  "ask": "Which perches are best for a bird's feet?",
+  "answers": [
+   "Perches of different sizes",
+   "Perches that are all the same",
+   "Only very thin perches"
+  ],
+  "why": "Using perches of different thickness helps keep a bird's feet healthy.",
+  "source": "https://www.rspca.org.uk/adviceandwelfare/pets/birds/environment"
+ },
+ {
+  "id": "general-9",
+  "topic": "general",
+  "ask": "Why is it good to hide bits of food around a bird's cage?",
+  "answers": [
+   "It keeps the bird busy",
+   "It keeps the food fresh",
+   "It helps the bird sleep"
+  ],
+  "why": "Looking for food gives a bird something to do, so it does not get bored.",
+  "source": "https://www.merckvetmanual.com/bird-owners/choosing-and-taking-care-of-a-pet-bird/behavior-of-pet-birds"
+ },
+ {
+  "id": "general-10",
+  "topic": "general",
+  "ask": "When is it safe to leave a bird alone with a cat?",
+  "answers": [
+   "Never",
+   "When the cat is old",
+   "When the cat is friendly"
+  ],
+  "why": "Even a cat that knows the bird may hurt it, so keep them apart.",
+  "source": "https://kb.rspca.org.au/knowledge-base/how-will-i-keep-my-bird-safe-against-household-hazards/"
+ },
+ {
+  "id": "conure-1",
+  "topic": "conure",
+  "ask": "What should a pet conure eat the most of?",
+  "answers": [
+   "Bird pellets",
+   "Sunflower seeds",
+   "Sweet fruit"
+  ],
+  "why": "Pellets are made to give birds what they need. Seeds and fruit are only small extras.",
+  "source": "https://vcahospitals.com/know-your-pet/conures-feeding"
+ },
+ {
+  "id": "conure-2",
+  "topic": "conure",
+  "ask": "Which food must you never give to a conure?",
+  "answers": [
+   "Avocado",
+   "Bird pellets",
+   "Washed vegetables"
+  ],
+  "why": "Avocado can poison conures and other parrots.",
+  "source": "https://vcahospitals.com/know-your-pet/conures-feeding"
+ },
+ {
+  "id": "conure-3",
+  "topic": "conure",
+  "ask": "Why should old fruit be taken out of a conure's cage?",
+  "answers": [
+   "It can go bad and upset its tummy",
+   "It makes the cage too cold",
+   "It makes the bird grow too fast"
+  ],
+  "why": "Fresh food left in the cage can spoil, and spoiled food can make a bird ill.",
+  "source": "https://vcahospitals.com/know-your-pet/conures-feeding"
+ },
+ {
+  "id": "conure-4",
+  "topic": "conure",
+  "ask": "What color is a grown-up sun conure?",
+  "answers": [
+   "Mostly yellow and orange",
+   "Mostly blue and white",
+   "Mostly black and grey"
+  ],
+  "why": "Grown sun conures are mostly deep yellow with orange, and have some green on the wings and tail.",
+  "source": "https://parrots.org/encyclopedia/sun-conure/"
+ },
+ {
+  "id": "conure-5",
+  "topic": "conure",
+  "ask": "Which part of the world do wild conures come from?",
+  "answers": [
+   "Central and South America",
+   "Africa",
+   "Australia"
+  ],
+  "why": "Wild conures live in Mexico, Central America and South America.",
+  "source": "https://vcahospitals.com/know-your-pet/conures"
+ },
+ {
+  "id": "conure-6",
+  "topic": "conure",
+  "ask": "Why did sun conures become rare in the wild?",
+  "answers": [
+   "Too many were caught to sell as pets",
+   "They all flew away to cold countries",
+   "They stopped being able to fly"
+  ],
+  "why": "People trapped very large numbers of them, so few are left in the wild.",
+  "source": "https://parrots.org/encyclopedia/sun-conure/"
+ },
+ {
+  "id": "conure-7",
+  "topic": "conure",
+  "ask": "What in the kitchen can make air that is harmful to a conure?",
+  "answers": [
+   "A hot nonstick pan",
+   "A bowl of cold water",
+   "A wooden spoon"
+  ],
+  "why": "Nonstick pans can give off a gas that is very harmful to birds, so keep birds out of the kitchen.",
+  "source": "https://vetmed.illinois.edu/pet-health-columns/bad-for-birds-prevent-poisoning-in-avian-pets/"
+ },
+ {
+  "id": "conure-8",
+  "topic": "conure",
+  "ask": "Your conure is fluffed up and sleeps more than usual. What should you do?",
+  "answers": [
+   "Ask an adult to call a bird vet",
+   "Wait a month to see if it stops",
+   "Give it medicine by yourself"
+  ],
+  "why": "Fluffed feathers and extra sleep can be signs that a bird is ill, so a vet should see it.",
+  "source": "https://www.merckvetmanual.com/bird-owners/routine-care-and-safety-of-birds/illness-in-pet-birds"
+ },
+ {
+  "id": "conure-9",
+  "topic": "conure",
+  "ask": "How do wild green-cheeked conures usually live?",
+  "answers": [
+   "In flocks of about 10 to 20",
+   "Alone, far from other birds",
+   "In flocks of many thousands"
+  ],
+  "why": "They like company and are rarely seen alone.",
+  "source": "https://animaldiversity.org/accounts/Pyrrhura_molinae"
+ },
+ {
+  "id": "africanGrey-1",
+  "topic": "africanGrey",
+  "ask": "What color is the tail of a Congo African grey?",
+  "answers": [
+   "Bright red",
+   "Bright yellow",
+   "Dark blue"
+  ],
+  "why": "The Congo grey has a grey body and a bright red tail. Its smaller cousin, the Timneh, has a dark maroon tail.",
+  "source": "https://vcahospitals.com/know-your-pet/african-grey-parrots-general"
+ },
+ {
+  "id": "africanGrey-2",
+  "topic": "africanGrey",
+  "ask": "Where do wild grey parrots live?",
+  "answers": [
+   "Africa",
+   "Australia",
+   "South America"
+  ],
+  "why": "They live in West and Central Africa, mostly in thick forest.",
+  "source": "https://www.ifaw.org/uk/animals/grey-parrots"
+ },
+ {
+  "id": "africanGrey-3",
+  "topic": "africanGrey",
+  "ask": "Which wild food do grey parrots like very much?",
+  "answers": [
+   "Oil palm fruit",
+   "Fish from rivers",
+   "Grass from open fields"
+  ],
+  "why": "Wild greys eat many fruits, seeds and nuts, and they are very fond of oil palm fruit.",
+  "source": "https://vcahospitals.com/know-your-pet/african-grey-feeding"
+ },
+ {
+  "id": "africanGrey-4",
+  "topic": "africanGrey",
+  "ask": "What may happen if a pet grey is bored for a long time?",
+  "answers": [
+   "It may scream or harm its feathers",
+   "Its beak may change color",
+   "It may start to lay more eggs"
+  ],
+  "why": "Being bored can upset a grey. Toys and safe things to chew help to keep them busy.",
+  "source": "https://vcahospitals.com/know-your-pet/african-grey-parrots-general"
+ },
+ {
+  "id": "africanGrey-5",
+  "topic": "africanGrey",
+  "ask": "Where do big flocks of wild greys often sleep?",
+  "answers": [
+   "On islands in rivers",
+   "In caves under the ground",
+   "On the ground in open fields"
+  ],
+  "why": "Fewer hunting animals can reach the islands, so the birds are safer there.",
+  "source": "https://www.ifaw.org/uk/animals/grey-parrots"
+ },
+ {
+  "id": "africanGrey-6",
+  "topic": "africanGrey",
+  "ask": "Which food should be only a small part of a pet grey's meals?",
+  "answers": [
+   "Seeds",
+   "Bird pellets",
+   "Mixed vegetables"
+  ],
+  "why": "Many seeds are high in fat and low in calcium. Greys need better food than seeds alone.",
+  "source": "https://vcahospitals.com/know-your-pet/african-grey-feeding"
+ },
+ {
+  "id": "africanGrey-7",
+  "topic": "africanGrey",
+  "ask": "Many countries agreed to help wild greys. What did they agree to stop?",
+  "answers": [
+   "Selling wild greys to other countries",
+   "Planting trees where greys live",
+   "Watching greys in the forest"
+  ],
+  "why": "Too many wild greys were being taken to be pets, so in 2016 countries voted to ban the trade.",
+  "source": "https://www.fws.gov/press-release/2016-10/strongest-cites-protections-signal-hopeful-future-african-grey-parrots"
+ },
+ {
+  "id": "africanGrey-8",
+  "topic": "africanGrey",
+  "ask": "What should you do before a grey flies around a room?",
+  "answers": [
+   "Close the windows and doors",
+   "Switch on the ceiling fan",
+   "Open a window for fresh air"
+  ],
+  "why": "Closed windows and doors stop the bird from getting out. Ceiling fans must be off.",
+  "source": "https://rspca.org.uk/adviceandwelfare/pets/birds/environment"
+ },
+ {
+  "id": "africanGrey-9",
+  "topic": "africanGrey",
+  "ask": "How can two pet greys that are not a pair keep each other company safely?",
+  "answers": [
+   "In two cages in the same room",
+   "Together in one cage",
+   "In two rooms with the doors shut"
+  ],
+  "why": "Large parrots may fight in one cage. In the same room they can still see and hear each other.",
+  "source": "https://rspca.org.uk/adviceandwelfare/pets/birds/company"
+ },
+ {
+  "id": "macaw-1",
+  "topic": "macaw",
+  "ask": "Which is the largest kind of macaw?",
+  "answers": [
+   "Hyacinth macaw",
+   "Scarlet macaw",
+   "Hahn's macaw"
+  ],
+  "why": "The hyacinth macaw is about 1 meter long. Hahn's macaw is only about 30 centimeters.",
+  "source": "https://seaworld.org/animals/facts/birds/macaws/"
+ },
+ {
+  "id": "macaw-2",
+  "topic": "macaw",
+  "ask": "What can help you tell a macaw from many other parrots?",
+  "answers": [
+   "Bare skin on its face",
+   "A tall crest on its head",
+   "A very short tail"
+  ],
+  "why": "Macaws have bare skin on the face and long tail feathers.",
+  "source": "https://seaworld.org/animals/facts/birds/macaws/"
+ },
+ {
+  "id": "macaw-3",
+  "topic": "macaw",
+  "ask": "What surprising thing do wild macaws eat at riverbanks?",
+  "answers": [
+   "Clay",
+   "Fish",
+   "Frogs"
+  ],
+  "why": "Scientists think the clay may help macaws deal with harmful things in some plants.",
+  "source": "https://animals.sandiegozoo.org/node/95"
+ },
+ {
+  "id": "macaw-4",
+  "topic": "macaw",
+  "ask": "Where do most wild macaws nest?",
+  "answers": [
+   "In holes in trees or cliffs",
+   "In tall grass on the ground",
+   "On floating plants in lakes"
+  ],
+  "why": "Holes in trees, earth banks and cliffs give them a place for their eggs and chicks.",
+  "source": "https://animals.sandiegozoo.org/node/95"
+ },
+ {
+  "id": "macaw-5",
+  "topic": "macaw",
+  "ask": "Which is a good toy for a pet macaw?",
+  "answers": [
+   "Safe hard wood to chew",
+   "A thin plastic bag",
+   "A piece of old painted metal"
+  ],
+  "why": "Macaws love to chew with their strong beaks, so they need plenty of bird-safe toys.",
+  "source": "https://vcahospitals.com/know-your-pet/macaws-general"
+ },
+ {
+  "id": "macaw-6",
+  "topic": "macaw",
+  "ask": "How many nuts can most pet macaws have?",
+  "answers": [
+   "A few each day",
+   "A big bowl at every meal",
+   "As many as they want"
+  ],
+  "why": "Macaws need some fat, but nuts must never be their only food.",
+  "source": "https://vcahospitals.com/know-your-pet/macaws---feeding"
+ },
+ {
+  "id": "macaw-7",
+  "topic": "macaw",
+  "ask": "Why can it be hard to see that a macaw is ill?",
+  "answers": [
+   "Birds often hide that they are ill",
+   "Birds only get ill at night",
+   "Birds never change how they act"
+  ],
+  "why": "Watch for small changes in how it eats, moves or sounds, and tell an adult so they can call a bird vet.",
+  "source": "https://www.merckvetmanual.com/bird-owners/routine-care-and-safety-of-birds/illness-in-pet-birds"
+ },
+ {
+  "id": "macaw-8",
+  "topic": "macaw",
+  "ask": "Why are many wild macaws in danger?",
+  "answers": [
+   "Forests are cut and birds are caught",
+   "There are too many fruit trees",
+   "Their feathers are too bright"
+  ],
+  "why": "Macaws need forests to live in. Many have also been taken from the wild to be sold.",
+  "source": "https://lazoo.org/explore-your-zoo/our-animals/birds/macaw/"
+ },
+ {
+  "id": "macaw-9",
+  "topic": "macaw",
+  "ask": "Besides a very big cage, what does a pet macaw need every day?",
+  "answers": [
+   "Time outside its cage",
+   "A brand new perch",
+   "A different room to sleep in"
+  ],
+  "why": "Macaws are big, playful birds. They need time out of the cage and attention from people.",
+  "source": "https://vcahospitals.com/know-your-pet/macaws-general"
+ },
+ {
+  "id": "lovebird-10",
+  "topic": "lovebird",
+  "ask": "What does \"Agapornis\", the scientific name of lovebirds, mean?",
+  "answers": [
+   "Love and bird",
+   "Green and small",
+   "Loud and fast"
+  ],
+  "why": "It is made of old words for \"love\" and \"bird\".",
+  "source": "https://parrots.org/encyclopedia/masked-lovebird/"
+ },
+ {
+  "id": "lovebird-11",
+  "topic": "lovebird",
+  "ask": "What do lovebirds use to climb up a wall?",
+  "answers": [
+   "Feet and beak",
+   "Only their tail",
+   "Sticky feathers"
+  ],
+  "why": "They hold on with their feet and beak, and often beat their wings to help.",
+  "source": "https://animaldiversity.org/accounts/Agapornis_roseicollis/"
+ },
+ {
+  "id": "lovebird-12",
+  "topic": "lovebird",
+  "ask": "What do lovebirds do when they are cold?",
+  "answers": [
+   "Sit close together",
+   "Dig a deep hole",
+   "Stand in water"
+  ],
+  "why": "They fluff out their feathers and sit close, in pairs or groups of 4 or 5.",
+  "source": "https://animaldiversity.org/accounts/Agapornis_roseicollis/"
+ },
+ {
+  "id": "lovebird-13",
+  "topic": "lovebird",
+  "ask": "How long is a peach-faced lovebird?",
+  "answers": [
+   "About 15 cm",
+   "About 50 cm",
+   "About 1 meter"
+  ],
+  "why": "It is about 15 centimeters long, which makes it a small parrot.",
+  "source": "https://animaldiversity.org/accounts/Agapornis_roseicollis/"
+ },
+ {
+  "id": "lovebird-14",
+  "topic": "lovebird",
+  "ask": "How long do real peach-faced lovebird eggs take to hatch?",
+  "answers": [
+   "About 23 days",
+   "About 2 days",
+   "About 6 months"
+  ],
+  "why": "In this game it takes minutes. In real life it is about 23 days.",
+  "source": "https://animaldiversity.org/accounts/Agapornis_roseicollis/"
+ },
+ {
+  "id": "lovebird-15",
+  "topic": "lovebird",
+  "ask": "What do wild peach-faced lovebirds eat most?",
+  "answers": [
+   "Seeds",
+   "Fish",
+   "Leaves"
+  ],
+  "why": "They eat mostly seeds, and drink several times a day because it is hot and dry there.",
+  "source": "https://animaldiversity.org/accounts/Agapornis_roseicollis/"
+ },
+ {
+  "id": "budgie-10",
+  "topic": "budgie",
+  "ask": "How long do real budgie eggs take to hatch?",
+  "answers": [
+   "18 days",
+   "3 days",
+   "90 days"
+  ],
+  "why": "Real budgie eggs hatch after 18 days. In this game it is much faster.",
+  "source": "https://vcahospitals.com/know-your-pet/budgies-general"
+ },
+ {
+  "id": "budgie-11",
+  "topic": "budgie",
+  "ask": "What does the first part of the budgie's scientific name mean?",
+  "answers": [
+   "Melodious parrot",
+   "Sleepy parrot",
+   "Tiny green parrot"
+  ],
+  "why": "Melopsittacus means \"melodious parrot\". Budgies warble and chatter.",
+  "source": "https://parrots.org/encyclopedia/budgerigar/"
+ },
+ {
+  "id": "budgie-12",
+  "topic": "budgie",
+  "ask": "When can tens of thousands of wild budgies gather in one flock?",
+  "answers": [
+   "After good rain",
+   "In a snowstorm",
+   "At every full moon"
+  ],
+  "why": "Very large flocks form after good rain.",
+  "source": "https://australian.museum/learn/animals/birds/budgerigar/"
+ },
+ {
+  "id": "budgie-13",
+  "topic": "budgie",
+  "ask": "When do young budgies leave the nest?",
+  "answers": [
+   "At 4 to 5 weeks",
+   "At 4 to 5 days",
+   "At 4 to 5 years"
+  ],
+  "why": "In real life, young budgies leave the nest when they are 4 to 5 weeks old.",
+  "source": "https://vcahospitals.com/know-your-pet/budgies-general"
+ },
+ {
+  "id": "budgie-14",
+  "topic": "budgie",
+  "ask": "When do wild budgies do most of their drinking?",
+  "answers": [
+   "In the morning",
+   "At midnight",
+   "Only when it rains"
+  ],
+  "why": "Most of their drinking is done in the morning.",
+  "source": "https://australian.museum/learn/animals/birds/budgerigar/"
+ },
+ {
+  "id": "budgie-15",
+  "topic": "budgie",
+  "ask": "About how heavy is a budgie?",
+  "answers": [
+   "30 grams",
+   "300 grams",
+   "3 kilograms"
+  ],
+  "why": "A budgie weighs only about 30 grams.",
+  "source": "https://animaldiversity.org/accounts/Melopsittacus_undulatus/"
+ },
+ {
+  "id": "cockatiel-10",
+  "topic": "cockatiel",
+  "ask": "What can it mean when a cockatiel's crest stands straight up?",
+  "answers": [
+   "It is alert",
+   "It is asleep",
+   "It is thirsty"
+  ],
+  "why": "The crest shows its mood. Straight up, the bird is alert.",
+  "source": "https://animaldiversity.org/accounts/Nymphicus_hollandicus/"
+ },
+ {
+  "id": "cockatiel-11",
+  "topic": "cockatiel",
+  "ask": "How fast can a cockatiel fly?",
+  "answers": [
+   "Over 64 km an hour",
+   "As slowly as you walk",
+   "Over 300 km an hour"
+  ],
+  "why": "Cockatiels can fly faster than 64 kilometers an hour.",
+  "source": "https://animaldiversity.org/accounts/Nymphicus_hollandicus/"
+ },
+ {
+  "id": "cockatiel-12",
+  "topic": "cockatiel",
+  "ask": "About how much of a cockatiel's length is its tail?",
+  "answers": [
+   "Half",
+   "A tenth",
+   "Nearly all of it"
+  ],
+  "why": "The tail is about 15 centimeters long, about half of the bird.",
+  "source": "https://animaldiversity.org/accounts/Nymphicus_hollandicus/"
+ },
+ {
+  "id": "cockatiel-13",
+  "topic": "cockatiel",
+  "ask": "What does a cockatiel do after a sip of water?",
+  "answers": [
+   "Lifts its head to swallow",
+   "Shakes its feet dry",
+   "Closes its eyes and naps"
+  ],
+  "why": "It lifts its head to swallow, and looks around at the same time.",
+  "source": "https://animaldiversity.org/accounts/Nymphicus_hollandicus/"
+ },
+ {
+  "id": "cockatiel-14",
+  "topic": "cockatiel",
+  "ask": "How often does a cockatiel lay an egg while it fills its nest?",
+  "answers": [
+   "About every two days",
+   "About every ten minutes",
+   "About once a month"
+  ],
+  "why": "One egg comes about every 48 hours.",
+  "source": "https://vcahospitals.com/know-your-pet/cockatiels-general"
+ },
+ {
+  "id": "cockatiel-15",
+  "topic": "cockatiel",
+  "ask": "What is the front of a grey cockatiel's wing like?",
+  "answers": [
+   "White",
+   "Bright red",
+   "Dark blue"
+  ],
+  "why": "Wild cockatiels are grey, with white on the front of each wing.",
+  "source": "https://vcahospitals.com/know-your-pet/cockatiels-general"
+ },
+ {
+  "id": "general-11",
+  "topic": "general",
+  "ask": "What does a bird not have?",
+  "answers": [
+   "Teeth",
+   "A stomach",
+   "A skeleton"
+  ],
+  "why": "Birds have a beak and no teeth. A strong stomach does the work.",
+  "source": "https://animaldiversity.org/accounts/Aves/"
+ },
+ {
+  "id": "general-12",
+  "topic": "general",
+  "ask": "Which bird is the heaviest parrot?",
+  "answers": [
+   "The kakapo",
+   "The budgie",
+   "The cockatiel"
+  ],
+  "why": "A kakapo can weigh up to 3 kilograms. It is too heavy to fly.",
+  "source": "https://animals.sandiegozoo.org/animals/parrot"
+ },
+ {
+  "id": "general-13",
+  "topic": "general",
+  "ask": "How long are the smallest parrots, the pygmy parrots?",
+  "answers": [
+   "Less than 10 cm",
+   "About 40 cm",
+   "About 1 meter"
+  ],
+  "why": "They are less than 10 centimeters long and weigh about 10 grams.",
+  "source": "https://animals.sandiegozoo.org/animals/parrot"
+ },
+ {
+  "id": "general-14",
+  "topic": "general",
+  "ask": "What is a lorikeet's tongue like?",
+  "answers": [
+   "A little brush",
+   "A sharp needle",
+   "A flat spoon"
+  ],
+  "why": "It is like a brush, which is good for sipping nectar from flowers.",
+  "source": "https://animals.sandiegozoo.org/animals/parrot"
+ },
+ {
+  "id": "general-15",
+  "topic": "general",
+  "ask": "When does a newly hatched parrot open its eyes?",
+  "answers": [
+   "At about 2 weeks old",
+   "As soon as it hatches",
+   "At about 1 year old"
+  ],
+  "why": "Its eyes stay closed until it is about 2 weeks old.",
+  "source": "https://animals.sandiegozoo.org/animals/parrot"
+ },
+ {
+  "id": "general-16",
+  "topic": "general",
+  "ask": "About how many species of birds are there in the world?",
+  "answers": [
+   "10,000",
+   "100",
+   "500"
+  ],
+  "why": "There are about 10,000 species of birds.",
+  "source": "https://animaldiversity.org/accounts/Aves/"
+ },
+ {
+  "id": "conure-10",
+  "topic": "conure",
+  "ask": "How do sun conures help new plants to grow?",
+  "answers": [
+   "They drop seeds in new places",
+   "They water the ground",
+   "They dig holes with their beaks"
+  ],
+  "why": "Seeds from the fruit they eat come out unharmed in their droppings.",
+  "source": "https://animaldiversity.org/accounts/Aratinga_solstitialis/"
+ },
+ {
+  "id": "conure-11",
+  "topic": "conure",
+  "ask": "What is the call of a flying sun conure like?",
+  "answers": [
+   "Very loud and high",
+   "Very soft and low",
+   "It makes no sound"
+  ],
+  "why": "It calls \"screek-screek\", three to six times in a row.",
+  "source": "https://animaldiversity.org/accounts/Aratinga_solstitialis/"
+ },
+ {
+  "id": "conure-12",
+  "topic": "conure",
+  "ask": "How many eggs does a sun conure lay?",
+  "answers": [
+   "3 or 4",
+   "1",
+   "20 to 30"
+  ],
+  "why": "It lays 3 or 4 eggs, which hatch after 23 to 27 days in real life.",
+  "source": "https://animaldiversity.org/accounts/Aratinga_solstitialis/"
+ },
+ {
+  "id": "conure-13",
+  "topic": "conure",
+  "ask": "When do young sun conures leave the nest?",
+  "answers": [
+   "At 7 to 8 weeks",
+   "At 7 to 8 days",
+   "At 7 to 8 years"
+  ],
+  "why": "They leave the nest when they are 7 to 8 weeks old.",
+  "source": "https://animaldiversity.org/accounts/Aratinga_solstitialis/"
+ },
+ {
+  "id": "conure-14",
+  "topic": "conure",
+  "ask": "About how long is a sun conure?",
+  "answers": [
+   "30 cm",
+   "5 cm",
+   "2 meters"
+  ],
+  "why": "It is about 30 centimeters long, as long as a school ruler.",
+  "source": "https://parrots.org/encyclopedia/sun-conure/"
+ },
+ {
+  "id": "conure-15",
+  "topic": "conure",
+  "ask": "What shape is a sun conure's tail?",
+  "answers": [
+   "Long and pointed",
+   "Short and round",
+   "Curly"
+  ],
+  "why": "It has a long, pointed tail.",
+  "source": "https://animaldiversity.org/accounts/Aratinga_solstitialis/"
+ },
+ {
+  "id": "africanGrey-10",
+  "topic": "africanGrey",
+  "ask": "What could the famous grey parrot Alex do?",
+  "answers": [
+   "Name 50 things",
+   "Ride a bicycle",
+   "Swim under water"
+  ],
+  "why": "Alex could name 50 things and 7 colors.",
+  "source": "https://animaldiversity.org/accounts/Psittacus_erithacus/"
+ },
+ {
+  "id": "africanGrey-11",
+  "topic": "africanGrey",
+  "ask": "What color are the eyes of a young African grey?",
+  "answers": [
+   "Grey",
+   "Bright red",
+   "Pale yellow"
+  ],
+  "why": "They are grey at first and turn pale yellow when it grows up.",
+  "source": "https://vcahospitals.com/know-your-pet/african-grey-parrots-general"
+ },
+ {
+  "id": "africanGrey-12",
+  "topic": "africanGrey",
+  "ask": "How long can a Congo African grey live?",
+  "answers": [
+   "45 to 55 years",
+   "2 to 3 years",
+   "About 200 years"
+  ],
+  "why": "It lives so long that a pet grey needs a very long promise of care.",
+  "source": "https://vcahospitals.com/know-your-pet/african-grey-parrots-general"
+ },
+ {
+  "id": "africanGrey-13",
+  "topic": "africanGrey",
+  "ask": "How do young greys learn their calls?",
+  "answers": [
+   "From parents and the flock",
+   "From the wind in the trees",
+   "By reading books"
+  ],
+  "why": "They learn them from their parents and the other birds of the flock.",
+  "source": "https://animaldiversity.org/accounts/Psittacus_erithacus/"
+ },
+ {
+  "id": "africanGrey-14",
+  "topic": "africanGrey",
+  "ask": "What color is the beak of a Congo African grey?",
+  "answers": [
+   "Black",
+   "Orange",
+   "White"
+  ],
+  "why": "The beak of a Congo African grey is all black.",
+  "source": "https://vcahospitals.com/know-your-pet/african-grey-parrots-general"
+ },
+ {
+  "id": "africanGrey-15",
+  "topic": "africanGrey",
+  "ask": "What do wild African greys eat most?",
+  "answers": [
+   "Nuts and fruit",
+   "Fish and crabs",
+   "Grass and moss"
+  ],
+  "why": "They eat mostly nuts and fruit, and also leaves, bark, flowers and insects.",
+  "source": "https://animaldiversity.org/accounts/Psittacus_erithacus/"
+ },
+ {
+  "id": "macaw-10",
+  "topic": "macaw",
+  "ask": "How much of a scarlet macaw's length is its tail?",
+  "answers": [
+   "A third to a half",
+   "A tiny bit",
+   "All but the beak"
+  ],
+  "why": "A scarlet macaw is about 89 centimeters long, and much of it is tail.",
+  "source": "https://animaldiversity.org/accounts/Ara_macao/"
+ },
+ {
+  "id": "macaw-11",
+  "topic": "macaw",
+  "ask": "What can a macaw crush with its beak?",
+  "answers": [
+   "A Brazil nut",
+   "A big rock",
+   "An iron bar"
+  ],
+  "why": "Its beak is strong enough to crush a whole Brazil nut.",
+  "source": "https://animals.sandiegozoo.org/animals/macaw"
+ },
+ {
+  "id": "macaw-12",
+  "topic": "macaw",
+  "ask": "How far may macaws fly in a day to find food?",
+  "answers": [
+   "Up to 24 km",
+   "Up to 100 meters",
+   "Up to 5,000 km"
+  ],
+  "why": "They may fly up to 24 kilometers a day.",
+  "source": "https://animals.sandiegozoo.org/animals/macaw"
+ },
+ {
+  "id": "macaw-13",
+  "topic": "macaw",
+  "ask": "What happens to most macaws' eyes as they grow up?",
+  "answers": [
+   "They change color",
+   "They grow feathers",
+   "They close for good"
+  ],
+  "why": "Grey or black eyes turn brown or yellow.",
+  "source": "https://animals.sandiegozoo.org/animals/macaw"
+ },
+ {
+  "id": "macaw-14",
+  "topic": "macaw",
+  "ask": "How long may young scarlet macaws stay with their parents?",
+  "answers": [
+   "1 to 2 years",
+   "1 to 2 days",
+   "20 to 30 years"
+  ],
+  "why": "They grow up slowly, and may stay for one to two years.",
+  "source": "https://animaldiversity.org/accounts/Ara_macao/"
+ },
+ {
+  "id": "macaw-15",
+  "topic": "macaw",
+  "ask": "How many macaws may live and fly together in one flock?",
+  "answers": [
+   "10 to 30",
+   "Exactly 3",
+   "Always just one"
+  ],
+  "why": "Macaws live in pairs, in families, or in flocks of 10 to 30.",
+  "source": "https://animals.sandiegozoo.org/animals/macaw"
+ }
+]

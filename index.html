@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#1a1d18" />
+    <title>Bird Care</title>
+    <meta name="description" content="A free 3D game: feed, play with and raise a happy bird family. No ads, no accounts." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Bird Care" />
+    <meta property="og:description" content="Feed, play with and raise a happy bird family. Free, with no ads and no accounts." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="/icons/icon-180.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Bird Care" />
+    <script>
+      // If the game itself cannot be fetched, say so instead of waiting for ever.
+      addEventListener('error', (e) => {
+        const fact = document.querySelector('#loading .fact')
+        if (e.target.tagName === 'SCRIPT' && fact) fact.textContent = 'The game could not load. Check your internet, then open the page again.'
+      }, true)
+    </script>
+    <style>
+      /* Here, not in the style sheet, so it shows at once. */
+      body { margin: 0; background: #1a1d18; }
+      .loading { position: fixed; inset: 0; display: grid; align-items: end; justify-items: center; padding: 0 24px 9vh; background: #1a1d18 url(book/garden.webp) center / cover; color: #f4f1e8; font: 16px/1.4 system-ui, sans-serif; text-align: center; }
+      .loading .title { width: min(460px, 100%); padding: 18px 22px 22px; border-radius: 14px; background: rgba(22, 26, 20, 0.88); }
+      .loading h1 { margin: 0; font-size: 34px; }
+      .loading .fact { min-height: 2.8em; margin: 6px 0 12px; }
+      .loading .bar { height: 12px; overflow: hidden; border-radius: 6px; background: #454b3f; }
+      .loading .bar i { display: block; width: 0; height: 100%; border-radius: 6px; background: #8fbf55; transition: width 0.3s; }
+    </style>
+  </head>
+  <body>
+    <canvas id="view" tabindex="-1" aria-label="The garden"></canvas>
+    <div id="ui"><div id="loading" class="loading"><div class="title"><h1>Bird Care</h1><p class="fact">Opening the garden</p><div class="bar"><i></i></div></div></div></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

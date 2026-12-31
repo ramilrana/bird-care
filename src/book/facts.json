@@ -1,0 +1,527 @@
+[
+ {
+  "topic": "lovebird",
+  "title": "Food",
+  "text": "Special bird pellets should be most of a lovebird's food. Add washed vegetables and a little fruit. Seeds are only for small treats.",
+  "source": "https://vcahospitals.com/know-your-pet/lovebirds-feeding"
+ },
+ {
+  "topic": "lovebird",
+  "title": "Home in the wild",
+  "text": "Wild lovebirds come from Africa. One kind, the grey-headed lovebird, comes from the island of Madagascar.",
+  "source": "https://vcahospitals.com/know-your-pet/lovebirds---general"
+ },
+ {
+  "topic": "lovebird",
+  "title": "How to spot one",
+  "text": "A lovebird is a small, stocky parrot with a big beak. Its tail is round or square, not long and pointed.",
+  "source": "https://www.mspca.org/pet_resources/bird-care-guide/"
+ },
+ {
+  "topic": "lovebird",
+  "title": "Company",
+  "text": "Lovebirds are very social. They do best living with another lovebird, and they need lots of attention.",
+  "source": "https://www.mspca.org/pet_resources/bird-care-guide/"
+ },
+ {
+  "topic": "lovebird",
+  "title": "Chewing",
+  "text": "Lovebirds enjoy chewing. Paper, soft wood and bird-safe toys keep them busy and happy.",
+  "source": "https://vcahospitals.com/know-your-pet/lovebirds---general"
+ },
+ {
+  "topic": "lovebird",
+  "title": "Making a nest",
+  "text": "Peach-faced lovebirds chew paper into strips. Then they tuck the strips into their feathers and carry them to the nest.",
+  "source": "https://vcahospitals.com/know-your-pet/lovebirds---general",
+  "looks": [
+   "lovebird-green",
+   "lovebird-lutino",
+   "lovebird-dutch-blue",
+   "lovebird-violet"
+  ]
+ },
+ {
+  "topic": "budgie",
+  "title": "Food",
+  "text": "Small-bird pellets should be most of a budgie's food, with some washed vegetables and fruit. Eating only seeds is not healthy.",
+  "source": "https://vcahospitals.com/know-your-pet/budgies-feeding"
+ },
+ {
+  "topic": "budgie",
+  "title": "Home in the wild",
+  "text": "Wild budgies live in Australia, mostly in dry, grassy places. They fly together in large flocks.",
+  "source": "https://animaldiversity.org/accounts/Melopsittacus_undulatus/"
+ },
+ {
+  "topic": "budgie",
+  "title": "How to spot one",
+  "text": "A wild budgie has a green body, a yellow face and black spots on its throat. Pet budgies can also be blue, yellow or white.",
+  "source": "https://vcahospitals.com/know-your-pet/budgies-general"
+ },
+ {
+  "topic": "budgie",
+  "title": "Male or female?",
+  "text": "Look at the cere, the bare part around a budgie's nostrils. It is often blue on a grown male and pink or brown on a grown female.",
+  "source": "https://vcahospitals.com/know-your-pet/budgies-general"
+ },
+ {
+  "topic": "budgie",
+  "title": "Room to fly",
+  "text": "A budgie's cage should be big enough to fly from perch to perch and to stretch both wings without touching anything.",
+  "source": "https://spca.nz/advice-and-welfare/article/caring-for-budgies"
+ },
+ {
+  "topic": "budgie",
+  "title": "A record talker",
+  "text": "Some budgies can learn to copy words. In 1995, a budgie named Puck set a record by knowing 1,728 words!",
+  "source": "https://kids.spcaeducation.org.nz/animal-care/companion-birds/"
+ },
+ {
+  "topic": "cockatiel",
+  "title": "The crest",
+  "text": "The tall feathers on a cockatiel's head are called a crest. The crest moves up and down to show how the bird feels.",
+  "source": "https://animaldiversity.org/accounts/Nymphicus_hollandicus/"
+ },
+ {
+  "topic": "cockatiel",
+  "title": "Family",
+  "text": "The cockatiel is the smallest member of the cockatoo group. It has a crest and a long, pointed tail.",
+  "source": "https://animaldiversity.org/accounts/Nymphicus_hollandicus/"
+ },
+ {
+  "topic": "cockatiel",
+  "title": "Home in the wild",
+  "text": "Wild cockatiels live in Australia. They like open land with some trees, and they gather near fresh water.",
+  "source": "https://animaldiversity.org/accounts/Nymphicus_hollandicus/"
+ },
+ {
+  "topic": "cockatiel",
+  "title": "Food",
+  "text": "Pellets should be most of a cockatiel's food. Add some washed vegetables and a little fruit. Seeds are only for small treats.",
+  "source": "https://vcahospitals.com/know-your-pet/cockatiels-feeding"
+ },
+ {
+  "topic": "cockatiel",
+  "title": "Time to fly",
+  "text": "A tame cockatiel needs time out of its cage every day, in a safe room with the windows and doors shut.",
+  "source": "https://www.oregonhumane.org/wp-content/uploads/2022/09/Cockatiel-Care-Sheet.pdf"
+ },
+ {
+  "topic": "cockatiel",
+  "title": "Whistling",
+  "text": "Cockatiels are good at whistling but can only learn a little talking. Males are usually better talkers than females.",
+  "source": "https://vcahospitals.com/know-your-pet/cockatiels-general"
+ },
+ {
+  "topic": "general",
+  "title": "Safe air",
+  "text": "Keep birds out of the kitchen. Smoke, sprays and fumes from very hot non-stick pans are dangerous for them.",
+  "source": "https://kb.rspca.org.au/knowledge-base/how-will-i-keep-my-bird-safe-against-household-hazards/"
+ },
+ {
+  "topic": "general",
+  "title": "Unsafe foods",
+  "text": "Never give a bird avocado, chocolate, onion, or drinks with caffeine, such as coffee. These are poisonous to birds.",
+  "source": "https://vetmed.illinois.edu/pet-health-columns/bad-for-birds-prevent-poisoning-in-avian-pets/"
+ },
+ {
+  "topic": "general",
+  "title": "Signs of illness",
+  "text": "Birds often hide that they feel ill. If a bird is fluffed up, not moving much or eating less, ask an adult to call a bird vet.",
+  "source": "https://vcahospitals.com/know-your-pet/recognizing-the-signs-of-illness-in-pet-birds"
+ },
+ {
+  "topic": "general",
+  "title": "Vet visits",
+  "text": "Birds need a check-up with a vet every year, even when they look well. It is best to choose a vet before you get a bird.",
+  "source": "https://kids.spcaeducation.org.nz/animal-care/companion-birds/health/"
+ },
+ {
+  "topic": "general",
+  "title": "Sleep",
+  "text": "Birds need to sleep at night without being woken up. They may also take naps in the day.",
+  "source": "https://www.merckvetmanual.com/bird-owners/disorders-and-diseases-of-birds/skin-and-feather-disorders-of-pet-birds"
+ },
+ {
+  "topic": "general",
+  "title": "Fresh every day",
+  "text": "Every morning, give your bird fresh water and take away any old fruit and vegetables.",
+  "source": "https://kids.spcaeducation.org.nz/animal-care/companion-birds/environment/"
+ },
+ {
+  "topic": "general",
+  "title": "Clean hands",
+  "text": "Wash your hands with soap and water after you touch a bird, its toys, its dishes or its cage.",
+  "source": "https://www.cdc.gov/healthy-pets/about/birds.html"
+ },
+ {
+  "topic": "general",
+  "title": "Safe flying",
+  "text": "Before a bird flies indoors, close the windows and doors, turn off ceiling fans, and cover big mirrors and windows.",
+  "source": "https://www.rspca.org.uk/adviceandwelfare/pets/birds/environment"
+ },
+ {
+  "topic": "conure",
+  "title": "Food",
+  "text": "Bird pellets should be most of what a pet conure eats. Add washed vegetables, a little fruit and only a few seeds. Keep clean water there all day.",
+  "source": "https://vcahospitals.com/know-your-pet/conures-feeding"
+ },
+ {
+  "topic": "conure",
+  "title": "Never feed",
+  "text": "Never give a conure avocado, onion, chocolate, or drinks like coffee, tea and soda. These can make a bird very ill.",
+  "source": "https://vcahospitals.com/know-your-pet/conures-feeding"
+ },
+ {
+  "topic": "conure",
+  "title": "Where they come from",
+  "text": "Wild conures live in Mexico, Central America and South America. There are many kinds, and most of them are mainly green.",
+  "source": "https://vcahospitals.com/know-your-pet/conures"
+ },
+ {
+  "topic": "conure",
+  "title": "Spot a green-cheeked",
+  "text": "A grown green-cheeked conure has bright green cheeks, a brown or grey head and long red tail feathers. Some tails have blue tips.",
+  "source": "https://animaldiversity.org/accounts/Pyrrhura_molinae",
+  "looks": [
+   "conure-green-cheeked"
+  ]
+ },
+ {
+  "topic": "conure",
+  "title": "Not one kind",
+  "text": "In this game, sun and green-cheeked conures can be a pair. In real life they are two different species, from different parts of South America.",
+  "source": "https://parrots.org/encyclopedia/green-cheeked-conure/"
+ },
+ {
+  "topic": "conure",
+  "title": "Bath time",
+  "text": "Green-cheeked conures love to bathe, so they need fresh water every day. They are busy birds and enjoy swings, ladders and safe things to chew.",
+  "source": "https://parrots.org/encyclopedia/green-cheeked-conure/",
+  "looks": [
+   "conure-green-cheeked"
+  ]
+ },
+ {
+  "topic": "conure",
+  "title": "Rare in the wild",
+  "text": "Sun conures are endangered. So many were caught to be sold as pets that they are now hard to find in the wild.",
+  "source": "https://parrots.org/encyclopedia/sun-conure/",
+  "looks": [
+   "conure-sun"
+  ]
+ },
+ {
+  "topic": "africanGrey",
+  "title": "Food",
+  "text": "Give a grey bird pellets, vegetables and a little fruit. Greys that eat mostly seeds can run short of calcium, which their bodies need.",
+  "source": "https://vcahospitals.com/know-your-pet/african-grey-feeding"
+ },
+ {
+  "topic": "africanGrey",
+  "title": "Great talkers",
+  "text": "African greys are some of the best talkers of all pet parrots. Some learn songs and whistles, and can even sound like a ringing phone.",
+  "source": "https://vcahospitals.com/know-your-pet/african-grey-parrots-general"
+ },
+ {
+  "topic": "africanGrey",
+  "title": "Busy minds",
+  "text": "Greys need plenty to do, because being bored can upset them. Safe branches to chew and toys with hidden food help to keep them busy.",
+  "source": "https://vcahospitals.com/know-your-pet/african-grey-parrots-general"
+ },
+ {
+  "topic": "africanGrey",
+  "title": "Time to fly",
+  "text": "The RSPCA says birds kept indoors need at least six hours outside their cage every day, so they can fly. Shut the windows and doors first.",
+  "source": "https://rspca.org.uk/adviceandwelfare/pets/birds/environment"
+ },
+ {
+  "topic": "africanGrey",
+  "title": "Life in the wild",
+  "text": "Wild greys live in the forests of West and Central Africa. They look for food in small groups and gather in big flocks to sleep.",
+  "source": "https://parrots.org/encyclopedia/grey-parrot/"
+ },
+ {
+  "topic": "africanGrey",
+  "title": "Endangered",
+  "text": "Grey parrots are endangered. Many were caught to be sold as pets, and many of the forests they live in have been cut down.",
+  "source": "https://www.ifaw.org/uk/animals/grey-parrots"
+ },
+ {
+  "topic": "macaw",
+  "title": "Food",
+  "text": "Pet macaws need mostly bird pellets, with some vegetables and fruit. Most can also have a few nuts a day, such as walnuts or almonds.",
+  "source": "https://vcahospitals.com/know-your-pet/macaws---feeding"
+ },
+ {
+  "topic": "macaw",
+  "title": "Not one kind",
+  "text": "In this game, macaws of any color can be a pair. In real life they are different species. Green-winged macaws look like scarlet ones, but have green on their wings.",
+  "source": "https://parrots.org/encyclopedia/red-and-green-macaw/"
+ },
+ {
+  "topic": "macaw",
+  "title": "Strong beak",
+  "text": "A macaw has a big, strong beak and loves to chew. It always needs safe toys to bite, such as ones made of hard wood or cardboard.",
+  "source": "https://vcahospitals.com/know-your-pet/macaws-general"
+ },
+ {
+  "topic": "macaw",
+  "title": "Lots of space",
+  "text": "Big macaws can be up to about 1 meter long. They need a very large cage, and time outside it every day.",
+  "source": "https://vcahospitals.com/know-your-pet/macaws-general"
+ },
+ {
+  "topic": "macaw",
+  "title": "Clay eaters",
+  "text": "Hundreds of wild macaws may meet at a riverbank to eat clay. It gives them salt, and it may help with harmful things in unripe fruit.",
+  "source": "https://lazoo.org/explore-your-zoo/our-animals/birds/macaw/"
+ },
+ {
+  "topic": "macaw",
+  "title": "Family life",
+  "text": "Most macaws nest in holes in trees or cliffs. The mother keeps the eggs warm while the father brings her food.",
+  "source": "https://animals.sandiegozoo.org/node/95"
+ },
+ {
+  "topic": "macaw",
+  "title": "Macaws in danger",
+  "text": "Many kinds of macaw are in danger. Forests are being cut down, and some birds are caught and sold as pets against the law.",
+  "source": "https://lazoo.org/explore-your-zoo/our-animals/birds/macaw/"
+ },
+ {
+  "topic": "lovebird",
+  "title": "Their name",
+  "text": "The scientific name of lovebirds is Agapornis. It is made of old words that mean \"love\" and \"bird\".",
+  "source": "https://parrots.org/encyclopedia/masked-lovebird/"
+ },
+ {
+  "topic": "lovebird",
+  "title": "Good climbers",
+  "text": "Lovebirds can climb up walls! They hold on with their feet and beak, and often beat their wings to help.",
+  "source": "https://animaldiversity.org/accounts/Agapornis_roseicollis/"
+ },
+ {
+  "topic": "lovebird",
+  "title": "Keeping warm",
+  "text": "When it is cold, lovebirds fluff out their feathers. Then they sit close together, in pairs or in groups of 4 or 5.",
+  "source": "https://animaldiversity.org/accounts/Agapornis_roseicollis/"
+ },
+ {
+  "topic": "lovebird",
+  "title": "Fast flyers",
+  "text": "One peach-faced lovebird was recorded flying at 58 kilometers an hour. That is much faster than a person can run.",
+  "source": "https://animaldiversity.org/accounts/Agapornis_roseicollis/",
+  "looks": [
+   "lovebird-green",
+   "lovebird-lutino",
+   "lovebird-dutch-blue",
+   "lovebird-violet"
+  ]
+ },
+ {
+  "topic": "lovebird",
+  "title": "Eggs and chicks",
+  "text": "A peach-faced lovebird usually lays 4 to 6 eggs. In real life they hatch after about 23 days, and the young leave the nest about 6 weeks later.",
+  "source": "https://animaldiversity.org/accounts/Agapornis_roseicollis/",
+  "looks": [
+   "lovebird-green",
+   "lovebird-lutino",
+   "lovebird-dutch-blue",
+   "lovebird-violet"
+  ]
+ },
+ {
+  "topic": "budgie",
+  "title": "Their name",
+  "text": "The budgie's scientific name, Melopsittacus undulatus, tells about its song and its stripes. It means \"melodious parrot\" and \"wave-patterned\".",
+  "source": "https://parrots.org/encyclopedia/budgerigar/"
+ },
+ {
+  "topic": "budgie",
+  "title": "Eggs and chicks",
+  "text": "In real life, budgie eggs hatch after 18 days. The young birds leave the nest when they are 4 to 5 weeks old.",
+  "source": "https://vcahospitals.com/know-your-pet/budgies-general"
+ },
+ {
+  "topic": "budgie",
+  "title": "Huge flocks",
+  "text": "A flock of wild budgies often has 3 to 100 birds. After good rain, tens of thousands of them can fly together!",
+  "source": "https://australian.museum/learn/animals/birds/budgerigar/"
+ },
+ {
+  "topic": "budgie",
+  "title": "Chirrup and zit",
+  "text": "Budgies in a flock call to each other with a warbling \"chirrup\". When something scares them, they say \"zit\"!",
+  "source": "https://australian.museum/learn/animals/birds/budgerigar/"
+ },
+ {
+  "topic": "budgie",
+  "title": "Wild meals",
+  "text": "Wild budgies eat almost only the seeds of grasses and other small plants. They do most of their drinking in the morning.",
+  "source": "https://australian.museum/learn/animals/birds/budgerigar/"
+ },
+ {
+  "topic": "cockatiel",
+  "title": "Reading the crest",
+  "text": "Look at the crest! Standing up, it means the bird is alert. Lying flat, it can mean the bird is upset. Halfway, the bird is content.",
+  "source": "https://animaldiversity.org/accounts/Nymphicus_hollandicus/"
+ },
+ {
+  "topic": "cockatiel",
+  "title": "Fast flyers",
+  "text": "A cockatiel can fly faster than 64 kilometers an hour. It spreads its tail like a fan to help it steer up and down.",
+  "source": "https://animaldiversity.org/accounts/Nymphicus_hollandicus/"
+ },
+ {
+  "topic": "cockatiel",
+  "title": "A long tail",
+  "text": "About half of a cockatiel's length is its tail, which is about 15 centimeters long.",
+  "source": "https://animaldiversity.org/accounts/Nymphicus_hollandicus/"
+ },
+ {
+  "topic": "cockatiel",
+  "title": "A careful drinker",
+  "text": "A wild cockatiel takes only a sip or two of water. Then it lifts its head to swallow and to look around.",
+  "source": "https://animaldiversity.org/accounts/Nymphicus_hollandicus/"
+ },
+ {
+  "topic": "cockatiel",
+  "title": "Eggs and chicks",
+  "text": "A cockatiel lays about one egg every two days. In real life they hatch after 18 to 20 days, and the young leave the nest at 5 weeks.",
+  "source": "https://vcahospitals.com/know-your-pet/cockatiels-general"
+ },
+ {
+  "topic": "general",
+  "title": "No teeth",
+  "text": "Birds have a beak and no teeth. Their stomach is large and full of muscle.",
+  "source": "https://animaldiversity.org/accounts/Aves/"
+ },
+ {
+  "topic": "general",
+  "title": "Left or right?",
+  "text": "Many people are right-handed. Parrots have a favorite side too: each one likes to use one foot more than the other.",
+  "source": "https://animals.sandiegozoo.org/animals/parrot"
+ },
+ {
+  "topic": "general",
+  "title": "The smallest parrots",
+  "text": "Pygmy parrots are the smallest parrots. They are less than 10 centimeters long and weigh only about 10 grams.",
+  "source": "https://animals.sandiegozoo.org/animals/parrot"
+ },
+ {
+  "topic": "general",
+  "title": "Too heavy to fly",
+  "text": "The kakapo is the heaviest parrot. It can weigh up to 3 kilograms, which is too heavy for it to fly.",
+  "source": "https://animals.sandiegozoo.org/animals/parrot"
+ },
+ {
+  "topic": "general",
+  "title": "A tongue like a brush",
+  "text": "Lories and lorikeets have a tongue like a little brush. They use it to sip sweet nectar from flowers.",
+  "source": "https://animals.sandiegozoo.org/animals/parrot"
+ },
+ {
+  "topic": "general",
+  "title": "Newborn parrots",
+  "text": "A newly hatched parrot has almost no feathers. Its eyes stay closed until it is about 2 weeks old.",
+  "source": "https://animals.sandiegozoo.org/animals/parrot"
+ },
+ {
+  "topic": "conure",
+  "title": "Helping plants grow",
+  "text": "Sun conures eat fruit with the seeds inside. The seeds come out in their droppings in new places, where they can grow.",
+  "source": "https://animaldiversity.org/accounts/Aratinga_solstitialis/",
+  "looks": [
+   "conure-sun"
+  ]
+ },
+ {
+  "topic": "conure",
+  "title": "A loud call",
+  "text": "A flying sun conure calls \"screek-screek\", very loud and high, three to six times in a row.",
+  "source": "https://animaldiversity.org/accounts/Aratinga_solstitialis/",
+  "looks": [
+   "conure-sun"
+  ]
+ },
+ {
+  "topic": "conure",
+  "title": "Clever birds",
+  "text": "Sun conures are smart and curious. They can learn simple tricks, and some learn to say a few things.",
+  "source": "https://animaldiversity.org/accounts/Aratinga_solstitialis/",
+  "looks": [
+   "conure-sun"
+  ]
+ },
+ {
+  "topic": "conure",
+  "title": "Eggs and chicks",
+  "text": "A sun conure lays 3 or 4 eggs. In real life they hatch after 23 to 27 days, and the young leave the nest at 7 to 8 weeks.",
+  "source": "https://animaldiversity.org/accounts/Aratinga_solstitialis/",
+  "looks": [
+   "conure-sun"
+  ]
+ },
+ {
+  "topic": "africanGrey",
+  "title": "Clever Alex",
+  "text": "A famous African grey called Alex could name 50 things and 7 colors.",
+  "source": "https://animaldiversity.org/accounts/Psittacus_erithacus/"
+ },
+ {
+  "topic": "africanGrey",
+  "title": "Eyes that change",
+  "text": "A young grey has grey eyes. When it grows up, its eyes turn pale yellow.",
+  "source": "https://vcahospitals.com/know-your-pet/african-grey-parrots-general"
+ },
+ {
+  "topic": "africanGrey",
+  "title": "A long life",
+  "text": "A Congo African grey can live 45 to 55 years. Anyone who takes one home has to plan for a very long time.",
+  "source": "https://vcahospitals.com/know-your-pet/african-grey-parrots-general"
+ },
+ {
+  "topic": "africanGrey",
+  "title": "Learning to call",
+  "text": "Young greys learn their calls from their parents and from the other birds in the flock.",
+  "source": "https://animaldiversity.org/accounts/Psittacus_erithacus/"
+ },
+ {
+  "topic": "macaw",
+  "title": "A very long tail",
+  "text": "A scarlet macaw is about 89 centimeters long. Its tail is one third to one half of that!",
+  "source": "https://animaldiversity.org/accounts/Ara_macao/",
+  "looks": [
+   "macaw-scarlet"
+  ]
+ },
+ {
+  "topic": "macaw",
+  "title": "Nut crackers",
+  "text": "A macaw's beak is strong enough to crush a whole Brazil nut.",
+  "source": "https://animals.sandiegozoo.org/animals/macaw"
+ },
+ {
+  "topic": "macaw",
+  "title": "Far to breakfast",
+  "text": "Macaws may fly up to 24 kilometers in a day to find food.",
+  "source": "https://animals.sandiegozoo.org/animals/macaw"
+ },
+ {
+  "topic": "macaw",
+  "title": "Eyes that change",
+  "text": "Most macaws hatch with grey or black eyes. As they grow up, their eyes turn brown or yellow.",
+  "source": "https://animals.sandiegozoo.org/animals/macaw"
+ },
+ {
+  "topic": "macaw",
+  "title": "Growing up slowly",
+  "text": "Young scarlet macaws may stay with their parents for one to two years.",
+  "source": "https://animaldiversity.org/accounts/Ara_macao/",
+  "looks": [
+   "macaw-scarlet"
+  ]
+ }
+]

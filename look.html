@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Look check</title><link rel="icon" href="data:," />
+    <style>
+      html, body { margin: 0; height: 100%; overflow: hidden; background: #1a1d18; font: 14px system-ui; }
+      canvas { display: block; width: 100vw; height: 100dvh; touch-action: none; }
+      nav { position: absolute; left: 0; right: 0; bottom: 0; display: flex; gap: 6px; padding: 8px; overflow-x: auto; background: #10120ecc; }
+      button { font: inherit; min-height: 44px; padding: 0 14px; white-space: nowrap; border: 1px solid #5b6252; border-radius: 7px; background: #20241c; color: #f4f1e8; }
+      #fps { position: absolute; top: 8px; left: 8px; padding: 4px 10px; background: #10120ecc; color: #f4f1e8; border-radius: 6px; }
+    </style>
+  </head>
+  <body><canvas id="view"></canvas><div id="fps"></div><nav id="nav"></nav><script type="module" src="/src/look.ts"></script></body>
+</html>

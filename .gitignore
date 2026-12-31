@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dist-trial/
+assets-src/people/
+.superpowers/
+*.log
+.env*
+.dev.vars
+assets-src/animals/
+assets-src/sounds/
+*.keystore
+*.jks

@@ -1,0 +1,6 @@
+/.well-known/assetlinks.json
+  Content-Type: application/json
+/app/assetlinks.json
+  Content-Type: application/json
+/bird-care.apk
+  Content-Type: application/vnd.android.package-archive

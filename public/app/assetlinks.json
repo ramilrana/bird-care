@@ -1,0 +1,14 @@
+[
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "dev.pages.birdcaregarden",
+   "sha256_cert_fingerprints": [
+    "30:5B:CC:F4:31:2C:76:C0:AE:25:A9:C8:09:1A:35:EF:1B:70:22:F7:94:53:26:1C:58:51:82:22:D5:EF:D6:12"
+   ]
+  }
+ }
+]

@@ -1,0 +1,2 @@
+# The Android app looks for its proof there. Folders with a dot may be left out of an upload, so it lies elsewhere.
+/.well-known/assetlinks.json /app/assetlinks.json 200
